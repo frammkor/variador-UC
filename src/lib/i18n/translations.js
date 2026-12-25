@@ -542,7 +542,7 @@ export const translations = {
       eyebrow: 'Testimonios',
       titleStart: 'Más que un baile:',
       titleHighlight: 'un momento compartido.',
-      placeholderLabel: 'Nombre provisional',
+      placeholderLabel: 'Cliente de Dandy Dancers',
       carouselLabel: 'Carrusel de testimonios',
       items: [
         {

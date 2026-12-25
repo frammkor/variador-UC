@@ -100,6 +100,7 @@
     margin: 1.25rem 0 2rem;
     color: var(--body-color);
     font-size: 1rem;
+    font-style: italic;
     line-height: 1.35;
   }
 
