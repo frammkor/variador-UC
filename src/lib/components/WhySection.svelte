@@ -1,17 +1,24 @@
 <script>
-  let { copy, ctaHref = undefined, ctaExternal = false } = $props();
+  let { copy, ctaHref = undefined, ctaExternal = false, icons = [], definitionLabel = undefined, openModal = undefined } = $props();
 </script>
 
-<section class="section why" id="why">
+<section class="section why" class:benefits={icons.length > 0} id="why">
   <div class="container">
     <p class="eyebrow">{copy.eyebrow}</p>
     <h2 class="section-title">{copy.title}</h2>
     <p class="section-intro">{copy.intro}</p>
 
     <div class="issues">
-      {#each copy.items as item}
+      {#each copy.items as item, index}
         <section class="issue">
-          <h3>{item.title}</h3>
+          <div class="issue-heading">
+            <h3>{item.title}</h3>
+            {#if icons[index]}
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d={icons[index]} />
+              </svg>
+            {/if}
+          </div>
           <p>{item.description}</p>
         </section>
       {/each}
@@ -25,6 +32,11 @@
         rel={ctaExternal ? 'noreferrer' : undefined}
       >{copy.cta}</a>
     {/if}
+    {#if definitionLabel && openModal}
+      <button class="definition" type="button" onclick={openModal} aria-haspopup="dialog">
+        {definitionLabel}
+      </button>
+    {/if}
   </div>
 </section>
 
@@ -36,7 +48,48 @@
     background: var(--background-color);
   }
 
-  .why::before {
+  .benefits {
+    background: linear-gradient(135deg, var(--warm-surface), var(--primary-100) 60%, var(--primary-200));
+  }
+
+  .issue-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  .issue-heading svg {
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    color: var(--primary-500);
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.65;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .definition {
+    display: block;
+    margin: 0.5rem auto 0;
+    min-height: 2.75rem;
+    border: 0;
+    background: transparent;
+    color: var(--primary-800);
+    font: inherit;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+    cursor: pointer;
+  }
+
+  .definition:hover {
+    color: var(--primary-600);
+  }
+
+  .why:not(.benefits)::before {
     position: absolute;
     z-index: -1;
     inset: 0;

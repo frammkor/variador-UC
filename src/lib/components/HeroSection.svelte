@@ -1,23 +1,8 @@
 <script>
   import { getWhatsAppHref, taxiDancerInquiryMessage } from '$lib/config.js';
 
-  let { copy, modalCopy, registrationHref } = $props();
+  let { copy, modalCopy, openModal, registrationHref } = $props();
   const whatsappHref = getWhatsAppHref(taxiDancerInquiryMessage);
-  /** @type {HTMLDialogElement} */
-  let modal;
-
-  function openModal() {
-    modal.showModal();
-  }
-
-  function closeModal() {
-    modal.close();
-  }
-
-  /** @param {MouseEvent} event */
-  function closeOnBackdrop(event) {
-    if (event.target === modal) closeModal();
-  }
 </script>
 
 <section class="hero">
@@ -36,16 +21,6 @@
 
   </div>
 </section>
-
-<dialog bind:this={modal} aria-labelledby="taxi-dancer-modal-title" onclick={closeOnBackdrop}>
-  <div class="modal-content">
-    <button class="close" type="button" aria-label={modalCopy.modalClose} onclick={closeModal}>
-      <span aria-hidden="true">×</span>
-    </button>
-    <h2 id="taxi-dancer-modal-title">{modalCopy.title}</h2>
-    <p>{modalCopy.description}</p>
-  </div>
-</dialog>
 
 <style>
   .hero {
@@ -115,8 +90,7 @@
     color: var(--primary-100);
   }
 
-  .definition-trigger:focus-visible,
-  .close:focus-visible {
+  .definition-trigger:focus-visible {
     outline: 3px solid var(--primary-200);
     outline-offset: 3px;
   }
@@ -146,62 +120,6 @@
     font-size: 0.875rem;
     font-weight: 600;
     text-underline-offset: 0.2em;
-  }
-
-  dialog {
-    width: min(calc(100% - 2rem), 38rem);
-    max-height: calc(100vh - 2rem);
-    padding: 0;
-    overflow: auto;
-    border: 1px solid var(--primary-200);
-    border-radius: 1rem;
-    color: var(--text-color);
-    background: var(--background-color);
-    box-shadow: 0 1.5rem 4rem color-mix(in srgb, var(--primary-900) 28%, var(--transparent));
-  }
-
-  dialog::backdrop {
-    background: color-mix(in srgb, var(--primary-900) 68%, var(--transparent));
-    backdrop-filter: blur(3px);
-  }
-
-  .modal-content {
-    position: relative;
-    padding: clamp(2rem, 7vw, 3.5rem);
-  }
-
-  .modal-content h2 {
-    max-width: 18ch;
-    margin-bottom: 1.25rem;
-    font-size: clamp(1.75rem, 5vw, 2.25rem);
-    line-height: 1.15;
-  }
-
-  .modal-content > p {
-    margin-bottom: 0;
-    color: var(--body-color);
-    font-size: 1.0625rem;
-    line-height: 1.5;
-  }
-
-  .close {
-    position: absolute;
-    top: 1rem;
-    right: 1rem;
-    display: grid;
-    width: 2.5rem;
-    height: 2.5rem;
-    padding: 0;
-    place-items: center;
-    border: 0;
-    color: var(--heading-color);
-    background: var(--transparent);
-    font-size: 1.5rem;
-    cursor: pointer;
-  }
-
-  .close:hover {
-    color: var(--primary-500);
   }
 
   @media (min-width: 55rem) {

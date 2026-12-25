@@ -69,22 +69,22 @@ export const translations = {
         {
           title: 'Feel part of the dance scene',
           description:
-            'Arrive with someone who helps you understand the local codes and feel welcome from the first tanda.'
+            'A Dandy guides you through milonga etiquette and rituals from your very first tanda.'
         },
         {
           title: 'Dance at the level you want',
           description:
-            'Choose a dancer who matches your style and makes every tanda rewarding, whatever your level.'
+            'Choose a dancer who matches your style so you can enjoy every tanda.'
         },
         {
           title: 'Get more from classes',
           description:
-            'Share a lesson with a reliable dancer who can also help translate the teacher’s instructions.'
+            'A bilingual dancer can help you better understand classes taught in the local language.'
         },
         {
           title: 'Connect with the local community',
           description:
-            'Get to know the scene and connect with the local community without the discomfort of arriving alone.'
+            'Get to know the scene and connect with the community without the discomfort of arriving alone.'
         },
         {
           title: 'Practice in a real setting',
@@ -355,22 +355,22 @@ export const translations = {
         {
           title: 'Sentite parte de la escena de baile',
           description:
-            'Llegá con alguien que te ayude a entender los códigos locales y sentirte parte desde la primera tanda.'
+            'Un Dandy te orienta en los códigos y rituales de las milongas desde la primera tanda.'
         },
         {
           title: 'Bailá al nivel que buscás',
           description:
-            'Elegí un bailarín acorde a tu estilo para disfrutar cada tanda, sin importar tu nivel.'
+            'Elegí un bailarín acorde a tu estilo para disfrutar cada tanda.'
         },
         {
           title: 'Aprovechá mejor las clases',
           description:
-            'Compartí la clase con un bailarín confiable que también pueda ayudarte a traducir las indicaciones.'
+            'Un bailarín bilingüe puede ayudarte a entender mejor las clases dictadas en el idioma local.'
         },
         {
           title: 'Conectate con la comunidad local',
           description:
-            'Conocé el ambiente y conectate con la comunidad local sin la incomodidad de llegar solo.'
+            'Conocé el ambiente y conectate con la comunidad sin la incomodidad de llegar solo.'
         },
         {
           title: 'Practicá en un entorno real',
