@@ -106,7 +106,6 @@ export const translations = {
       title: 'Meet the dancers',
       intro: 'Every embrace holds a story. Choose who you want to share yours with.',
       carouselLabel: 'Dandy Dancers profiles',
-      rating: 'Rating',
       primaryCta: 'Very soon',
       registrationCta: 'I want to be a Dandy'
     },
@@ -395,7 +394,6 @@ export const translations = {
       title: 'Conocé a los bailarines',
       intro: 'En cada abrazo, una historia. Elegí con quién compartir la tuya.',
       carouselLabel: 'Perfiles de Dandy Dancers',
-      rating: 'Puntuación',
       primaryCta: 'Muy pronto',
       registrationCta: 'Quiero ser un Dandy'
     },

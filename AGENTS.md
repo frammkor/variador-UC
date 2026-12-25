@@ -32,7 +32,6 @@ The localized landing-page SEO is implemented through `src/lib/components/SeoHea
 - Structured data must match visible page content and current business reality.
 - Reuse stable `@id` values for the organization, website, service, and pages.
 - Update JSON-LD, visible copy, and LLM files together when business facts change.
-- Never add fabricated prices, availability, addresses, reviews, ratings, awards, dancer credentials, or policies.
 - Do not add `Offer`, `Review`, `AggregateRating`, `FAQPage`, or `LocalBusiness` data until the corresponding real, visible information exists and the schema type is accurate.
 - Keep the status as “launching soon” until customer booking is genuinely available. Remove that wording everywhere when the service launches.
 

@@ -3,9 +3,9 @@
 
   let { copy, activeStep = $bindable(0) } = $props();
   const dancers = [
-    { name: 'Fran', age: 33, rating: '90%', price: '30', image: '/images/td-ia-m-06.webp' },
-    { name: 'Tito', age: 28, rating: '85%', price: '30', image: '/images/td-ia-m-04.webp' },
-    { name: 'Edu', age: 41, rating: '97%', price: '35', image: '/images/td-ia-m-05.webp' }
+    { name: 'Fran', age: 33, price: '30', image: '/images/td-ia-m-06.webp' },
+    { name: 'Tito', age: 28, price: '30', image: '/images/td-ia-m-04.webp' },
+    { name: 'Edu', age: 41, price: '35', image: '/images/td-ia-m-05.webp' }
   ];
   let pointerStartX = 0;
   let didSwipe = false;
@@ -100,7 +100,7 @@
                 /></span
               >
               <span class="dancer-name"><strong>{dancer.name}</strong><small>{copy.viewProfile}</small></span>
-              <span class="dancer-stats"><strong>${dancer.price}/hr</strong><small>{copy.age} {dancer.age}</small><small class="rating" aria-label={`${copy.reviews}: ${dancer.rating}`}>★ {dancer.rating}</small></span>
+              <span class="dancer-stats"><strong>${dancer.price}/hr</strong><small>{copy.age} {dancer.age}</small></span>
               <span class:selected={index === 1} class="radio" aria-hidden="true"></span>
             </span>
           {/each}
@@ -162,7 +162,6 @@
   .dancer-name small { margin-top: .18rem; color: var(--primary-500); font-size: .52rem; text-decoration: underline; }
   .dancer-stats { align-items: flex-end; color: var(--gray-500); font-size: .52rem; line-height: 1.35; }
   .dancer-stats strong { color: var(--gray-800); font-size: .57rem; }
-  .dancer-stats .rating { color: var(--success-600); font-weight: 700; }
   .pending { margin: .65rem 0; padding: .65rem; border: 1px dashed var(--gray-300); border-radius: .7rem; color: var(--gray-400); background: var(--gray-50); font-size: .55rem; text-align: center; }
   .success { display: flex; height: 100%; align-items: center; justify-content: center; flex-direction: column; text-align: center; }
   .success-mark { display: grid; width: 4rem; height: 4rem; margin-bottom: 1.2rem; place-items: center; border-radius: 50%; color: var(--white); background: linear-gradient(145deg, var(--primary-500), var(--primary-800)); box-shadow: 0 8px 24px color-mix(in srgb, var(--primary-500) 28%, var(--transparent)); font-size: 2rem; }
