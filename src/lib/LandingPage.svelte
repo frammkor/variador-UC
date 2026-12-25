@@ -81,6 +81,7 @@
   />
   <AppPreviewSection
     copy={copy.previewSection}
+    ctaHref={whatsappHref}
     previewCopy={copy.hero.preview}
     PreviewComponent={PhonePreview}
   />

@@ -1,7 +1,7 @@
 <script>
   import { fade } from 'svelte/transition';
 
-  let { copy, previewCopy, PreviewComponent, tone = 'purple' } = $props();
+  let { copy, previewCopy, PreviewComponent, tone = 'purple', ctaHref = undefined } = $props();
   let activeStep = $state(0);
 </script>
 
@@ -12,18 +12,31 @@
   aria-labelledby="preview-title"
 >
   <div class="container preview-layout">
-    <div class="preview-copy" aria-live="polite">
-      {#key activeStep}
-        <div class="step-copy" transition:fade={{ duration: 220 }}>
-          <h2 class="section-title" id="preview-title">{copy.steps[activeStep].title}</h2>
-          <p>{copy.steps[activeStep].description}</p>
-        </div>
-      {/key}
+    <div class="preview-copy">
+      {#if copy.title}
+        <p class="eyebrow">{copy.eyebrow}</p>
+        <h2 class="section-title" id="preview-title">{copy.title}</h2>
+      {/if}
+      <div class="steps" aria-live="polite" aria-atomic="true">
+        {#key activeStep}
+          <div class="step-copy" transition:fade={{ duration: 220 }}>
+            {#if copy.title}
+              <h3>{activeStep + 1}. {copy.steps[activeStep].title}</h3>
+            {:else}
+              <h2 class="section-title" id="preview-title">{copy.steps[activeStep].title}</h2>
+            {/if}
+            <p>{copy.steps[activeStep].description}</p>
+          </div>
+        {/key}
+      </div>
     </div>
 
     <div class="preview-demo">
       <PreviewComponent copy={previewCopy} bind:activeStep />
     </div>
+    {#if ctaHref && copy.cta}
+      <a class="cta" href={ctaHref} target="_blank" rel="noreferrer">{copy.cta}</a>
+    {/if}
   </div>
 </section>
 
@@ -58,12 +71,48 @@
   }
 
   .preview-copy {
-    display: grid;
     width: 100%;
     max-width: 34rem;
+    text-align: center;
+  }
+
+  .steps {
+    display: grid;
     min-height: 8rem;
     align-items: center;
-    text-align: center;
+  }
+
+  .preview-copy > .section-title {
+    text-wrap: balance;
+  }
+
+  .preview-copy .eyebrow {
+    margin-bottom: 0.75rem;
+    text-wrap: balance;
+  }
+
+  h3 {
+    margin-bottom: 0.75rem;
+    color: inherit;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+
+  .cta {
+    display: inline-flex;
+    align-items: center;
+    min-height: 3rem;
+    padding: 0.8rem 1.25rem;
+    border-radius: 999px;
+    background: var(--white);
+    color: var(--primary-600);
+    text-decoration: none;
+    font-weight: 700;
+  }
+
+  .cta:hover {
+    background: var(--primary-50);
   }
 
   .step-copy {
@@ -79,7 +128,7 @@
     color: var(--white);
   }
 
-  .preview-copy p {
+  .step-copy p {
     margin-bottom: 0;
     line-height: 1.2rem;
   }
@@ -92,7 +141,7 @@
   @media (min-width: 55rem) {
     .preview-layout {
       grid-template-columns: minmax(17rem, 0.75fr) minmax(0, 1.25fr);
-      gap: 5rem;
+      column-gap: 5rem;
       align-items: center;
     }
 
@@ -101,6 +150,23 @@
       grid-row: 1;
       justify-self: start;
       text-align: left;
+    }
+
+    .preview-layout:has(.cta) {
+      grid-template-rows: 2fr 1fr;
+    }
+
+    .preview-layout:has(.cta) .preview-copy {
+      align-self: end;
+    }
+
+    .preview-layout:has(.cta) .preview-demo {
+      grid-row: 1 / 3;
+    }
+
+    .cta {
+      grid-column: 2;
+      place-self: start;
     }
 
     .preview-copy .section-title {

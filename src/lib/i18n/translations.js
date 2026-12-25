@@ -44,17 +44,20 @@ export const translations = {
         'A taxi dancer is a professional dancer you can book to share a milonga, class, or practice. Beyond dancing, they can help you feel comfortable in the local scene, understand its customs, and make the most of your time on the dance floor.'
     },
     previewSection: {
+      eyebrow: 'Hiring a taxi dancer has never been easier',
+      title: 'Meet your Dandy in 3 simple steps.',
+      cta: bookingCta.en,
       steps: [
         {
-          title: 'Meet your Dandy in 3 simple steps',
-          description: 'See how easy it is.'
+          title: 'Choose your milonga.',
+          description: 'Find a milonga that works for you by date, time and location.'
         },
         {
-          title: 'Choose the right dancer for your night',
+          title: 'Find your ideal dance partner.',
           description: 'Explore the available dancers and choose the Dandy you want.'
         },
         {
-          title: 'Your night, guaranteed',
+          title: 'All set.',
           description: 'You’re in good hands. Just enjoy the milonga.'
         }
       ]
@@ -330,17 +333,20 @@ export const translations = {
         'Un taxi dancer es un bailarín profesional que podés contratar para compartir una milonga, una clase o una práctica. Además de bailar, puede ayudarte a sentirte cómodo en la escena local, comprender sus códigos y aprovechar al máximo tu tiempo en la pista.'
     },
     previewSection: {
+      eyebrow: 'Contratar un Taxi Dancer nunca fue tan fácil',
+      title: 'Conocé a tu Dandy en 3 simples pasos.',
+      cta: bookingCta.es,
       steps: [
         {
-          title: 'Conocé a tu Dandy en 3 simples pasos',
-          description: 'Mirá lo fácil que es.'
+          title: 'Elegí la milonga.',
+          description: 'Buscá la milonga que más te guste por fecha, horario y lugar.'
         },
         {
-          title: 'Elegí al bailarín ideal para tu tango',
+          title: 'Encontrá al bailarín ideal.',
           description: 'Explorá los bailarines disponibles y elegí al Dandy que quieras.'
         },
         {
-          title: 'Tu experiencia asegurada',
+          title: 'Listo.',
           description: 'Estás en buenas manos. Vos disfrutá de la milonga.'
         }
       ]

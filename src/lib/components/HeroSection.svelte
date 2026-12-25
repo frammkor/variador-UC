@@ -64,7 +64,7 @@
     margin-bottom: 1.75rem;
     margin-inline: auto;
     color: color-mix(in srgb, var(--white) 92%, var(--transparent));
-    font-size: clamp(1.25rem, 5vw, 28pt);
+    font-size: clamp(1.25rem, 5vw, 18pt);
     line-height: 1.4;
     text-wrap: pretty;
   }
