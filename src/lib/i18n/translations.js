@@ -60,10 +60,10 @@ export const translations = {
       ]
     },
     why: {
-      eyebrow: 'Why Dandy Dancers',
+      linkLabel: 'Why Dandy Dancers',
+      eyebrow: 'Your time is valuable',
       title: 'Never sit out a dance',
-      intro:
-        'Your time in Buenos Aires is valuable. A trusted dancer turns uncertainty into the dance experience you were looking for.',
+      intro: 'Transform your dance experience',
       cta: bookingCta.en,
       items: [
         {
@@ -346,10 +346,10 @@ export const translations = {
       ]
     },
     why: {
-      eyebrow: 'Por qué Dandy Dancers',
+      linkLabel: 'Por qué Dandy Dancers',
+      eyebrow: 'Tu tiempo es valioso',
       title: 'No te quedes sin bailar',
-      intro:
-        'Tu tiempo en Buenos Aires es valioso. Un bailarín de confianza transforma la incertidumbre en la experiencia de baile que estabas buscando.',
+      intro: 'Transformá la experiencia de baile que estás buscando',
       cta: bookingCta.es,
       items: [
         {

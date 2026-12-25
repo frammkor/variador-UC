@@ -16,7 +16,7 @@
   const siteUrl = 'https://dandydancers.com';
   const pageUrl = $derived(`${siteUrl}/${language}/${routeName}/`);
   const footerLinks = $derived([
-    { href: `/${language}/#why`, label: copy.why.eyebrow },
+    { href: `/${language}/#why`, label: copy.why.linkLabel },
     { href: `/${language}/#dancers`, label: copy.dancers.eyebrow },
     { href: `/${language}/#testimonials`, label: copy.testimonials.eyebrow },
     { href: `/${language}/#about`, label: copy.about.eyebrow },

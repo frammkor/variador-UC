@@ -12,7 +12,7 @@
   let { language } = $props();
   const copy = $derived(getTranslations(language));
   const footerLinks = $derived([
-    { href: '../#why', label: copy.why.eyebrow },
+    { href: '../#why', label: copy.why.linkLabel },
     { href: '../#dancers', label: copy.dancers.eyebrow },
     { href: '../#testimonials', label: copy.testimonials.eyebrow },
     { href: '../#about', label: copy.about.eyebrow },
