@@ -1,7 +1,9 @@
 <script>
   import { socialLinks } from '$lib/config.js';
 
-  let { ariaLabel, whatsappMessage, compact = false } = $props();
+  let { ariaLabel, whatsappMessage, compact = false, includeEmail = true } = $props();
+
+  const links = $derived(socialLinks.filter((link) => includeEmail || link.id !== 'email'));
 
   /** @param {(typeof socialLinks)[number]} social */
   function getHref(social) {
@@ -14,9 +16,9 @@
   }
 </script>
 
-{#if socialLinks.length > 0}
+{#if links.length > 0}
   <nav class:compact aria-label={ariaLabel}>
-    {#each socialLinks as social (social.id)}
+    {#each links as social (social.id)}
       {@const href = getHref(social)}
       <a
         class="social-item"
@@ -38,8 +40,12 @@
             <path d="m4 7 8 6 8-6"></path>
           </svg>
         {:else if social.id === 'whatsapp'}
-          <svg class="brand-icon" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M12.04 2a9.84 9.84 0 0 0-8.45 14.9L2 22l5.25-1.55A9.96 9.96 0 1 0 12.04 2Zm5.81 13.93c-.25.7-1.47 1.34-2.03 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.32-1.72-.63-3.03-1.31-5-4.35-5.15-4.55-.15-.2-1.23-1.64-1.23-3.13 0-1.49.78-2.22 1.06-2.52.28-.3.61-.38.82-.38h.59c.19.01.44-.07.69.53.25.6.85 2.08.93 2.23.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.32.38-.45.51-.15.15-.3.31-.13.61.18.3.77 1.28 1.67 1.81 1.16.7 2.13.92 2.43 1.02.3.1.47.08.65-.12.17-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.27.1 1.75.83 2.05.98.3.15.5.22.57.35.08.12.08.72-.17 1.42Z"></path>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3.8 17A9.5 9.5 0 1 1 7 20.2L2.5 21.5Z"></path>
+            <path
+              stroke-width="1.5"
+              d="M8 7h2l1.2 3-1.4 1.4a8 8 0 0 0 3 3l1.4-1.4 3 1.2v2a1.2 1.2 0 0 1-1.3 1.2A10.2 10.2 0 0 1 6.8 8.3 1.2 1.2 0 0 1 8 7Z"
+            ></path>
           </svg>
         {/if}
         <span class="label">{social.label}</span>
@@ -94,20 +100,18 @@
     stroke: none;
   }
 
-  svg.brand-icon {
-    fill: currentColor;
-    stroke: none;
-  }
-
   nav.compact {
     flex-wrap: nowrap;
     gap: 0.2rem;
   }
 
   .compact .social-item {
-    width: 1.8rem;
-    min-height: 1.8rem;
+    width: clamp(1.875rem, 9vw, 2.5rem);
     justify-content: center;
+  }
+
+  .compact .social-item:hover {
+    color: var(--primary-200);
   }
 
   .compact .label {
@@ -123,7 +127,7 @@
   }
 
   .compact svg {
-    width: 1.05rem;
-    height: 1.05rem;
+    width: 1.25rem;
+    height: 1.25rem;
   }
 </style>

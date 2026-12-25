@@ -1,4 +1,6 @@
 <script>
+  import { pauseCarousel } from '$lib/pauseCarousel.js';
+
   let { copy, ctaLabel, ctaHref } = $props();
 </script>
 
@@ -10,7 +12,7 @@
     </h2>
   </div>
 
-  <div class="carousel" aria-label={copy.carouselLabel}>
+  <div use:pauseCarousel class="carousel" aria-label={copy.carouselLabel}>
     <div class="track">
       {#each [true, false, true] as duplicate}
         <div class="testimonial-list" aria-hidden={duplicate ? 'true' : undefined}>

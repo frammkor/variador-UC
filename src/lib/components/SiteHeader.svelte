@@ -1,6 +1,12 @@
 <script>
+  import SocialLinks from './SocialLinks.svelte';
+
   let { language, copy, homeHref, languageLinks } = $props();
 </script>
+
+{#snippet tagline()}
+  <span><span class="phrase">{copy.tagline[0]}</span> <span class="phrase">{copy.tagline[1]}</span></span>
+{/snippet}
 
 <header>
   <div class="container header-content">
@@ -8,10 +14,11 @@
       <a class="brand" href={homeHref} aria-label="Dandy Dancers">
         <span class="logo" aria-hidden="true"></span>
       </a>
-      <span class="desktop-tagline">{copy.tagline}</span>
+      <span class="desktop-tagline">{@render tagline()}</span>
     </div>
 
     <div class="header-actions">
+      <SocialLinks ariaLabel={copy.socialLinks} whatsappMessage={copy.whatsappMessage} includeEmail={false} compact />
       <nav class="language-nav" aria-label={copy.languageSelector}>
         <a
           href={languageLinks.en}
@@ -29,7 +36,7 @@
       </nav>
     </div>
   </div>
-  <div class="mobile-tagline">{copy.tagline}</div>
+  <div class="mobile-tagline">{@render tagline()}</div>
 </header>
 
 <style>
@@ -40,10 +47,10 @@
 
   .header-content {
     display: flex;
-    height: var(--header-main-height);
+    min-height: var(--header-main-height);
     align-items: center;
     justify-content: space-between;
-    gap: 1rem;
+    gap: 0.5rem;
     padding-block: 8px;
   }
 
@@ -61,14 +68,18 @@
     display: none;
   }
 
+  .phrase {
+    display: inline-block;
+  }
+
   .mobile-tagline {
     display: grid;
-    height: var(--header-tagline-height);
+    min-height: var(--header-tagline-height);
     padding-inline: 1rem;
     place-items: center;
     border-top: 1px solid color-mix(in srgb, var(--white) 16%, var(--transparent));
     color: var(--header-text-color);
-    font-size: 0.75rem;
+    font-size: 0.9375rem;
     line-height: 1.35;
     text-align: center;
   }
@@ -104,6 +115,10 @@
     }
 
     .logo { width: 120px; }
+
+    .header-actions {
+      gap: 1.25rem;
+    }
   }
 
   @media (min-width: 64rem) {
@@ -118,9 +133,9 @@
 
     .desktop-tagline {
       display: inline;
-      max-width: 25rem;
+      max-width: 32ch;
       color: var(--header-text-color);
-      font-size: 0.875rem;
+      font-size: 1.125rem;
       line-height: 1.4;
     }
 

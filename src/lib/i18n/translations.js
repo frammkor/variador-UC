@@ -1,8 +1,13 @@
+const bookingCta = {
+  en: 'Hire a taxi dancer',
+  es: 'Contratar un taxi dancer'
+};
+
 export const translations = {
   en: {
     navigation: {
       languageSelector: 'Language selector',
-      tagline: 'Spend less time sitting and more time dancing.',
+      tagline: ['Spend less time sitting', 'and more time dancing.'],
       socialLinks: 'Social media and contact links',
       whatsappMessage: 'Hi, I am interested in the taxi dancer service.'
     },
@@ -10,10 +15,11 @@ export const translations = {
     metaDescription:
       'Book a professional tango dance partner for milongas, lessons, and practice in Buenos Aires. A welcoming local tango experience for adult travelers.',
     hero: {
-      title: 'Book Taxi Dancers',
+      title: 'Book',
+      titleSecondLine: 'Taxi Dancers',
       supporting:
         'We help you find a dancer for the tango experience you dream of in Buenos Aires.',
-      cta: 'I want a taxi dancer',
+      cta: bookingCta.en,
       registrationCta: 'I want to be a Dandy',
       preview: {
         label: 'Illustrative platform preview',
@@ -58,7 +64,7 @@ export const translations = {
       title: 'Never sit out a dance',
       intro:
         'Your time in Buenos Aires is valuable. A trusted dancer turns uncertainty into the dance experience you were looking for.',
-      cta: 'I want a taxi dancer',
+      cta: bookingCta.en,
       items: [
         {
           title: 'Feel part of the dance scene',
@@ -287,7 +293,7 @@ export const translations = {
   es: {
     navigation: {
       languageSelector: 'Selector de idioma',
-      tagline: 'Pasá menos tiempo en la silla y más tiempo bailando.',
+      tagline: ['Pasá menos tiempo en la silla', 'y más tiempo bailando.'],
       socialLinks: 'Redes sociales y enlaces de contacto',
       whatsappMessage: 'Hola, me interesa el servicio de taxi dancers.'
     },
@@ -295,10 +301,11 @@ export const translations = {
     metaDescription:
       'Reservá un bailarín profesional de tango para milongas, clases y prácticas en Buenos Aires. Una experiencia local para viajeros adultos.',
     hero: {
-      title: 'Contrata taxi dancers',
+      title: 'Contratá',
+      titleSecondLine: 'Taxi Dancers',
       supporting:
         'Te ayudamos a encontrar un bailarín para vivir la experiencia de tango que soñás en Buenos Aires.',
-      cta: 'Quiero un taxi dancer',
+      cta: bookingCta.es,
       registrationCta: 'Quiero ser un Dandy',
       preview: {
         label: 'Vista ilustrativa de la plataforma',
@@ -343,7 +350,7 @@ export const translations = {
       title: 'No te quedes sin bailar',
       intro:
         'Tu tiempo en Buenos Aires es valioso. Un bailarín de confianza transforma la incertidumbre en la experiencia de baile que estabas buscando.',
-      cta: 'Quiero un taxi dancer',
+      cta: bookingCta.es,
       items: [
         {
           title: 'Sentite parte de la escena de baile',

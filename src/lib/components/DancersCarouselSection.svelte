@@ -1,4 +1,6 @@
 <script>
+  import { pauseCarousel } from '$lib/pauseCarousel.js';
+
   let { copy, registrationHref } = $props();
 
   const dancers = [
@@ -20,7 +22,7 @@
     <p class="section-intro">{copy.intro}</p>
   </div>
 
-  <div class="carousel" aria-label={copy.carouselLabel}>
+  <div use:pauseCarousel class="carousel" aria-label={copy.carouselLabel}>
     <div class="track">
       {#each [false, true] as duplicate}
         <div class="dancer-list" aria-hidden={duplicate ? 'true' : undefined}>

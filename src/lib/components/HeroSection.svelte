@@ -23,7 +23,7 @@
 <section class="hero">
   <div class="container hero-layout">
     <div class="hero-copy">
-      <h1>{copy.title}</h1>
+      <h1>{copy.title}<br />{copy.titleSecondLine}</h1>
       <p class="supporting">
         {copy.supporting}
         <button class="definition-trigger" type="button" onclick={openModal}>{modalCopy.title}</button>
@@ -76,11 +76,10 @@
   }
 
   h1 {
-    max-width: 12ch;
     margin-bottom: 1.25rem;
     margin-inline: auto;
     color: var(--white);
-    font-size: clamp(3rem, 13vw, 6.5rem);
+    font-size: min(14vw, 6.5rem);
     line-height: 0.95;
     letter-spacing: -0.055em;
   }
@@ -90,12 +89,14 @@
     margin-bottom: 1.75rem;
     margin-inline: auto;
     color: color-mix(in srgb, var(--white) 92%, var(--transparent));
-    line-height: 1.2rem;
+    font-size: clamp(1.25rem, 5vw, 28pt);
+    line-height: 1.4;
+    text-wrap: pretty;
   }
 
   .definition-trigger {
     display: inline;
-    margin: 0 0 0 0.25rem;
+    margin: 0;
     padding: 0;
     border: 0;
     color: var(--white);
