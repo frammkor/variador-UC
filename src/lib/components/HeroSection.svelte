@@ -119,6 +119,37 @@
     text-underline-offset: 0.2em;
   }
 
+  @media (width < 55rem) and (orientation: portrait) {
+    .hero {
+      padding-block: 2rem;
+      background:
+        linear-gradient(
+          color-mix(in srgb, var(--primary-900) 68%, transparent) 0%,
+          color-mix(in srgb, var(--primary-900) 60%, transparent) 40%,
+          color-mix(in srgb, var(--primary-900) 18%, transparent) 65%,
+          color-mix(in srgb, var(--primary-900) 76%, transparent) 100%
+        ),
+        url('/images/main-hero-mobile.webp') center / cover no-repeat;
+    }
+
+    /* Leave the foreground faces visible between the copy and the actions. */
+    .hero-copy {
+      align-self: stretch;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    h1 {
+      font-size: min(12vw, 4.5rem);
+    }
+
+    .actions {
+      margin-top: auto;
+      padding-top: 8rem;
+    }
+  }
+
   @media (min-width: 55rem) {
     .hero-copy {
       margin-inline: 0;
