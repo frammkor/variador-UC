@@ -1,8 +1,5 @@
 <script>
-  import { getWhatsAppHref, taxiDancerInquiryMessage } from '$lib/config.js';
-
-  let { copy, modalCopy, openModal, registrationHref } = $props();
-  const whatsappHref = getWhatsAppHref(taxiDancerInquiryMessage);
+  let { copy, modalCopy, openModal, registrationHref, ctaHref } = $props();
 </script>
 
 <section class="hero">
@@ -14,7 +11,7 @@
         <button class="definition-trigger" type="button" onclick={openModal}>{modalCopy.title}</button>
       </p>
       <div class="actions">
-        <a class="primary-cta" href={whatsappHref} target="_blank" rel="noreferrer">{copy.cta}</a>
+        <a class="primary-cta" href={ctaHref} target="_blank" rel="noreferrer">{copy.cta}</a>
         <a class="registration-link" href={registrationHref}>{copy.registrationCta}</a>
       </div>
     </div>

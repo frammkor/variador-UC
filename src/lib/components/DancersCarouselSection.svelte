@@ -1,7 +1,7 @@
 <script>
   import { pauseCarousel } from '$lib/pauseCarousel.js';
 
-  let { copy, registrationHref } = $props();
+  let { copy, ctaHref, registrationHref } = $props();
 
   // Public DD_DANCER profiles only (waitingForPublishingFlag = 0). DP filenames use dancerID.
   const dancers = [
@@ -72,8 +72,8 @@
   </div>
 
   <div class="container actions">
-    <button class="muted-cta" type="button" disabled>{copy.primaryCta}</button>
-    <a href={registrationHref}>{copy.registrationCta}</a>
+    <a class="cta" href={ctaHref} target="_blank" rel="noreferrer">{copy.primaryCta}</a>
+    <a class="registration-link" href={registrationHref}>{copy.registrationCta}</a>
   </div>
 </section>
 
@@ -94,8 +94,8 @@
   .identity { position: absolute; z-index: 2; right: 1rem; bottom: 1rem; left: 1rem; text-shadow: 0 2px 10px color-mix(in srgb, var(--primary-900) 72%, var(--transparent)); }
   .identity h3 { margin: 0; color: var(--white); font-size: 1.125rem; font-weight: 600; }
   .actions { display: flex; margin-top: 2.5rem; align-items: center; flex-direction: column; gap: .85rem; }
-  .muted-cta { min-height: 3rem; padding: .8rem 1.25rem; border: 1px solid color-mix(in srgb, var(--white) 24%, var(--transparent)); border-radius: 999px; color: color-mix(in srgb, var(--white) 68%, var(--transparent)); background: color-mix(in srgb, var(--white) 8%, var(--transparent)); font-weight: 700; cursor: default; }
-  .actions a { color: var(--primary-200); font-size: .875rem; font-weight: 600; }
+  .cta { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: .8rem 1.25rem; border-radius: 999px; color: var(--white); background: var(--primary-500); font-weight: 700; text-decoration: none; }
+  .registration-link { color: var(--primary-200); font-size: .875rem; font-weight: 600; }
 
   @keyframes marquee {
     to { transform: translateX(-50%); }

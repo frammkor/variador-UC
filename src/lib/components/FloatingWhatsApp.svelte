@@ -1,7 +1,10 @@
 <script>
-  import { getWhatsAppHref, taxiDancerInquiryMessage } from '$lib/config.js';
+  import { page } from '$app/state';
+  import { getWhatsAppHref } from '$lib/config.js';
+  import { getLanguageFromPath, getTranslations } from '$lib/i18n/index.js';
 
-  const whatsappHref = getWhatsAppHref(taxiDancerInquiryMessage);
+  const language = $derived(getLanguageFromPath(page.url.pathname));
+  const whatsappHref = $derived(getWhatsAppHref(getTranslations(language).navigation.whatsappMessage));
 </script>
 
 <a

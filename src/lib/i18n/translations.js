@@ -3,13 +3,18 @@ const bookingCta = {
   es: 'Contratar un taxi dancer'
 };
 
+const whatsappMessage = {
+  en: 'Hi, I am interested in the taxi dancer service.',
+  es: 'Hola, me interesa el servicio de taxi dancers.'
+};
+
 export const translations = {
   en: {
     navigation: {
       languageSelector: 'Language selector',
       tagline: ['Spend less time sitting', 'and more time dancing.'],
       socialLinks: 'Social media and contact links',
-      whatsappMessage: 'Hi, I am interested in the taxi dancer service.'
+      whatsappMessage: whatsappMessage.en
     },
     metaTitle: 'Tango Dance Partners in Buenos Aires | Dandy Dancers',
     metaDescription:
@@ -53,7 +58,7 @@ export const translations = {
           description: 'Find a milonga that works for you by date, time and location.'
         },
         {
-          title: 'Find your ideal dance partner.',
+          title: 'Find your ideal dancer.',
           description: 'Explore the available dancers and choose the Dandy you want.'
         },
         {
@@ -106,7 +111,7 @@ export const translations = {
       title: 'Meet the dancers',
       intro: 'Every embrace holds a story. Choose who you want to share yours with.',
       carouselLabel: 'Dandy Dancers profiles',
-      primaryCta: 'Very soon',
+      primaryCta: bookingCta.en,
       registrationCta: 'I want to be a Dandy'
     },
     about: {
@@ -282,7 +287,7 @@ export const translations = {
       navigationLabel: 'Main page sections',
       socialTitle: 'Follow us',
       legalLabel: 'Legal information',
-      whatsappMessage: 'Hi, I am interested in the taxi dancer service.'
+      whatsappMessage: whatsappMessage.en
     },
     legal: {
       eyebrow: 'Legal',
@@ -297,7 +302,7 @@ export const translations = {
       languageSelector: 'Selector de idioma',
       tagline: ['Pasá menos tiempo en la silla', 'y más tiempo bailando.'],
       socialLinks: 'Redes sociales y enlaces de contacto',
-      whatsappMessage: 'Hola, me interesa el servicio de taxi dancers.'
+      whatsappMessage: whatsappMessage.es
     },
     metaTitle: 'Bailarines de Tango en Buenos Aires | Dandy Dancers',
     metaDescription:
@@ -333,7 +338,7 @@ export const translations = {
     },
     previewSection: {
       eyebrow: 'Contratar un Taxi Dancer nunca fue tan fácil',
-      title: 'Conocé a tu Dandy en 3 simples pasos.',
+      title: 'Agendá con tu Dandy en 3 simples pasos',
       cta: bookingCta.es,
       steps: [
         {
@@ -341,7 +346,7 @@ export const translations = {
           description: 'Buscá la milonga que más te guste por fecha, horario y lugar.'
         },
         {
-          title: 'Encontrá al bailarín ideal.',
+          title: 'Elegí a tu bailarín ideal',
           description: 'Explorá los bailarines disponibles y elegí al Dandy que quieras.'
         },
         {
@@ -394,7 +399,7 @@ export const translations = {
       title: 'Conocé a los bailarines',
       intro: 'En cada abrazo, una historia. Elegí con quién compartir la tuya.',
       carouselLabel: 'Perfiles de Dandy Dancers',
-      primaryCta: 'Muy pronto',
+      primaryCta: bookingCta.es,
       registrationCta: 'Quiero ser un Dandy'
     },
     about: {
@@ -570,7 +575,7 @@ export const translations = {
       navigationLabel: 'Secciones de la página principal',
       socialTitle: 'Seguinos',
       legalLabel: 'Información legal',
-      whatsappMessage: 'Hola, me interesa el servicio de taxi dancers.'
+      whatsappMessage: whatsappMessage.es
     },
     legal: {
       eyebrow: 'Legal',

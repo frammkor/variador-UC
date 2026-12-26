@@ -10,11 +10,11 @@
   import WhySection from '$lib/components/WhySection.svelte';
   import DancersCarouselSection from '$lib/components/DancersCarouselSection.svelte';
   import TestimonialsSection from '$lib/components/TestimonialsSection.svelte';
-  import { getWhatsAppHref, taxiDancerInquiryMessage } from '$lib/config.js';
+  import { getWhatsAppHref } from '$lib/config.js';
 
   let { language } = $props();
   const copy = $derived(getTranslations(language));
-  const whatsappHref = getWhatsAppHref(taxiDancerInquiryMessage);
+  const whatsappHref = $derived(getWhatsAppHref(copy.navigation.whatsappMessage));
   const registrationHref = $derived(`/${language}/taxi-dancer-registration/`);
   const footerLinks = $derived([
     { href: '#why', label: copy.why.linkLabel },
@@ -67,17 +67,10 @@
 <main>
   <HeroSection
     copy={copy.hero}
+    ctaHref={whatsappHref}
     {openModal}
     modalCopy={copy.taxiDancer}
     {registrationHref}
-  />
-  <WhySection
-    copy={copy.why}
-    icons={benefitIcons}
-    definitionLabel={copy.taxiDancer.title}
-    {openModal}
-    ctaHref={whatsappHref}
-    ctaExternal
   />
   <AppPreviewSection
     copy={copy.previewSection}
@@ -87,7 +80,16 @@
   />
   <DancersCarouselSection
     copy={copy.dancers}
+    ctaHref={whatsappHref}
     {registrationHref}
+  />
+  <WhySection
+    copy={copy.why}
+    icons={benefitIcons}
+    definitionLabel={copy.taxiDancer.title}
+    {openModal}
+    ctaHref={whatsappHref}
+    ctaExternal
   />
   <TestimonialsSection copy={copy.testimonials} ctaLabel={copy.hero.cta} ctaHref={whatsappHref} />
   <AboutSection copy={copy.about} />
