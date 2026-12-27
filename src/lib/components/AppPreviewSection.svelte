@@ -46,6 +46,14 @@
     background: var(--primary-500);
   }
 
+  .preview-section.purple:has(+ :global(#dancers)) {
+    background: linear-gradient(
+      to bottom,
+      var(--primary-500) calc(100% - var(--section-space)),
+      var(--primary-900)
+    );
+  }
+
   .preview-section.light {
     color: var(--text-color);
     background: var(--background-color);

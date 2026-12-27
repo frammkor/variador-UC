@@ -39,7 +39,11 @@
 <style>
   .testimonials {
     overflow: hidden;
-    background: var(--testimonials-background);
+    background: linear-gradient(
+      to bottom,
+      var(--testimonials-background) calc(100% - var(--section-space)),
+      var(--background-color)
+    );
   }
 
   .heading {

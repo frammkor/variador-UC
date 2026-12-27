@@ -49,7 +49,12 @@
   }
 
   .benefits {
-    background: linear-gradient(135deg, var(--warm-surface), var(--primary-100) 60%, var(--primary-200));
+    background: linear-gradient(
+      to bottom,
+      var(--primary-900),
+      var(--primary-800) 35%,
+      var(--testimonials-background) 85%
+    );
   }
 
   .issue-heading {
@@ -109,6 +114,15 @@
     margin-inline: auto;
     color: var(--text-color);
     text-align: center;
+  }
+
+  .benefits :global(.eyebrow) {
+    color: var(--primary-200);
+  }
+
+  .benefits :global(.section-title),
+  .benefits :global(.section-intro) {
+    color: var(--white);
   }
 
   .issues {
