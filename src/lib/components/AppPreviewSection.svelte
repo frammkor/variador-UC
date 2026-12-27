@@ -168,6 +168,7 @@
     }
 
     .preview-layout:has(.cta) {
+      grid-template-columns: minmax(20rem, 0.75fr) minmax(0, 1.25fr);
       grid-template-rows: 2fr 1fr;
     }
 

@@ -55,7 +55,29 @@
   }
 </script>
 
-<div class="preview">
+<div class="preview" role="group" aria-label={copy.progressLabel}>
+  <div class="step-controls">
+    {#each copy.steps as step, index}
+      <button
+        type="button"
+        class="dot"
+        aria-label={`${index + 1}. ${step}`}
+        aria-current={index === activeStep ? 'step' : undefined}
+        onclick={() => (activeStep = index)}
+      ></button>
+    {/each}
+  </div>
+  <button
+    type="button"
+    class="previous"
+    aria-label={copy.previousStep}
+    disabled={activeStep === 0}
+    onclick={previousStep}
+  >
+    <svg width="4" height="8" viewBox="0 0 4 8" aria-hidden="true">
+      <path d="M4 0 0 4l4 4" />
+    </svg>
+  </button>
   <div
     class="phone"
     onclick={handleClick}
@@ -118,9 +140,17 @@
       <span class="screen-hint">{copy.tapHint}</span>
     </span>
   </div>
-  <div class="progress" aria-label={copy.progressLabel}>
-    {#each copy.steps as _, index}<button type="button" class:active={index === activeStep} aria-label={`${index + 1}`} aria-current={index === activeStep ? 'step' : undefined} onclick={() => (activeStep = index)}></button>{/each}
-  </div>
+  <button
+    type="button"
+    class="next"
+    aria-label={copy.nextStep}
+    disabled={activeStep === copy.steps.length - 1}
+    onclick={nextStep}
+  >
+    <svg width="4" height="8" viewBox="0 0 4 8" aria-hidden="true">
+      <path d="M0 0 4 4 0 8" />
+    </svg>
+  </button>
   <p class="label">{copy.label}</p>
 </div>
 
@@ -171,9 +201,61 @@
   .summary { width: 100%; box-sizing: border-box; margin: 1.3rem 0 1rem; padding: .9rem; border: 1px solid var(--primary-200); border-radius: .8rem; background: var(--primary-surface); font-size: .63rem; line-height: 1.6; }
   .success-note { max-width: 15rem; color: var(--gray-500); font-size: .58rem; line-height: 1.5; }
   .screen-hint { position: absolute; right: 0; bottom: .45rem; left: 0; color: var(--gray-400); font-size: .47rem; text-align: center; }
-  .progress { display: flex; gap: .5rem; margin-top: 1rem; }
-  .progress button { width: .625rem; height: .625rem; padding: 0; border: 0; border-radius: 50%; background: var(--primary-200); cursor: pointer; }
-  .progress button.active { background: var(--primary-500); }
+  .step-controls {
+    display: flex;
+    margin-bottom: 0.25rem;
+  }
+
+  .preview button {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+  }
+
+  .phone, .previous, .next { grid-area: 2 / 1; }
+
+  .preview .previous,
+  .preview .next {
+    align-self: center;
+    width: min(9vw, 44px);
+  }
+
+  .previous { justify-self: start; transform: translateX(-100%); }
+  .next { justify-self: end; transform: translateX(100%); }
+
+  .preview button:disabled { visibility: hidden; }
+  .preview button:focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+  .preview button:hover { background: color-mix(in srgb, currentColor 12%, transparent); }
+  .preview svg {
+    overflow: visible;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .step-controls .dot { width: 24px; }
+  .dot::before {
+    content: '';
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: currentColor;
+    opacity: 0.55;
+  }
+
+  .dot[aria-current]::before {
+    opacity: 1;
+    box-shadow: 0 0 0 3px color-mix(in srgb, currentColor 25%, transparent);
+  }
 
   @media (min-width: 48rem) {
     .phone { width: 18.25rem; aspect-ratio: 280 / 590; }
