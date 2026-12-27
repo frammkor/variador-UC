@@ -1,5 +1,5 @@
 <script>
-  import { pauseCarousel } from '$lib/pauseCarousel.js';
+  import ScrollingCarousel from './ScrollingCarousel.svelte';
 
   let { copy, ctaLabel, ctaHref } = $props();
 </script>
@@ -12,24 +12,18 @@
     </h2>
   </div>
 
-  <div use:pauseCarousel class="carousel" aria-label={copy.carouselLabel}>
-    <div class="track">
-      {#each [true, false, true] as duplicate}
-        <div class="testimonial-list" aria-hidden={duplicate ? 'true' : undefined}>
-          {#each copy.items as testimonial}
-            <blockquote class="testimonial-card">
-              <span class="quote-mark" aria-hidden="true">“</span>
-              <p>{testimonial.quote}</p>
-              <div class="testimonial-meta">
-                <strong>{testimonial.name}</strong>
-                <span>{copy.placeholderLabel}</span>
-              </div>
-            </blockquote>
-          {/each}
+  <ScrollingCarousel label={copy.carouselLabel} duration="65s" gap="1.5rem">
+    {#each copy.items as testimonial}
+      <blockquote class="testimonial-card">
+        <span class="quote-mark" aria-hidden="true">“</span>
+        <p>{testimonial.quote}</p>
+        <div class="testimonial-meta">
+          <strong>{testimonial.name}</strong>
+          <span>{copy.placeholderLabel}</span>
         </div>
-      {/each}
-    </div>
-  </div>
+      </blockquote>
+    {/each}
+  </ScrollingCarousel>
 
   <div class="container actions">
     <a class="cta" href={ctaHref} target="_blank" rel="noreferrer">{ctaLabel}</a>
@@ -38,6 +32,7 @@
 
 <style>
   .testimonials {
+    --carousel-margin: clamp(2.5rem, 7vw, 5rem);
     overflow: hidden;
     background: linear-gradient(
       to bottom,
@@ -66,18 +61,6 @@
     color: var(--primary-500);
   }
 
-  .carousel {
-    width: 100%;
-    margin: clamp(2.5rem, 7vw, 5rem) auto 0;
-    padding-block: 1rem;
-    overflow: hidden;
-    mask-image: linear-gradient(to right, var(--transparent), var(--black) 4%, var(--black) 96%, var(--transparent));
-    -webkit-mask-image: linear-gradient(to right, var(--transparent), var(--black) 4%, var(--black) 96%, var(--transparent));
-  }
-
-  .track { display: flex; width: max-content; animation: marquee 65s linear infinite; will-change: transform; }
-  .testimonial-list { display: flex; flex: 0 0 auto; gap: 1.5rem; padding-right: 1.5rem; }
-
   .testimonial-card {
     position: relative;
     display: flex;
@@ -85,7 +68,8 @@
     margin: 0;
     padding: 2rem;
     box-sizing: border-box;
-    flex: 0 0 min(84vw, 24rem);
+    width: min(84vw, 24rem);
+    flex: none;
     flex-direction: column;
     border: 1px solid var(--primary-100);
     border-radius: 1rem;
@@ -141,11 +125,6 @@
     text-decoration: none;
   }
 
-  @keyframes marquee {
-    from { transform: translateX(-33.333333%); }
-    to { transform: translateX(-66.666667%); }
-  }
-
   @media (min-width: 48rem) {
     .heading {
       text-align: left;
@@ -157,13 +136,7 @@
     }
 
     .testimonial-card {
-      flex-basis: min(38vw, 28rem);
+      width: min(38vw, 28rem);
     }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .carousel { overflow-x: auto; }
-    .track { animation: none; }
-    .testimonial-list[aria-hidden='true'] { display: none; }
   }
 </style>

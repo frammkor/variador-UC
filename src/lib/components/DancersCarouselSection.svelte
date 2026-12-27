@@ -1,5 +1,5 @@
 <script>
-  import { pauseCarousel } from '$lib/pauseCarousel.js';
+  import ScrollingCarousel from './ScrollingCarousel.svelte';
 
   let { copy, ctaHref, registrationHref } = $props();
 
@@ -45,31 +45,25 @@
     <p class="section-intro">{copy.intro}</p>
   </div>
 
-  <div use:pauseCarousel class="carousel" aria-label={copy.carouselLabel}>
-    <div class="track" style:--dancer-count={dancers.length}>
-      {#each [false, true] as duplicate}
-        <div class="dancer-list" aria-hidden={duplicate ? 'true' : undefined}>
-          {#each dancers as dancer (dancer.id)}
-            <article class="dancer-card">
-              <div class="photo">
-                <img
-                  src={`/images/dancers/DP${dancer.id}.webp`}
-                  alt=""
-                  width="560"
-                  height="560"
-                  loading="lazy"
-                  draggable="false"
-                />
-                <div class="identity">
-                  <h3>{dancer.name}</h3>
-                </div>
-              </div>
-            </article>
-          {/each}
+  <ScrollingCarousel label={copy.carouselLabel} duration={`${dancers.length * 8}s`} gap="2.75rem">
+    {#each dancers as dancer (dancer.id)}
+      <article class="dancer-card">
+        <div class="photo">
+          <img
+            src={`/images/dancers/DP${dancer.id}.webp`}
+            alt=""
+            width="560"
+            height="560"
+            loading="lazy"
+            draggable="false"
+          />
+          <div class="identity">
+            <h3>{dancer.name}</h3>
+          </div>
         </div>
-      {/each}
-    </div>
-  </div>
+      </article>
+    {/each}
+  </ScrollingCarousel>
 
   <div class="container actions">
     <a class="cta" href={ctaHref} target="_blank" rel="noreferrer">{copy.primaryCta}</a>
@@ -78,15 +72,12 @@
 </section>
 
 <style>
-  .dancers { overflow: hidden; color: var(--white); background: var(--primary-900); }
+  .dancers { --carousel-padding: 2.75rem; overflow: hidden; color: var(--white); background: var(--primary-900); }
   .heading { text-align: center; }
   .heading :global(.eyebrow),
   .heading :global(.section-title),
   .heading :global(.section-intro) { margin-inline: auto; color: var(--white); }
   .heading :global(.eyebrow) { color: var(--primary-200); }
-  .carousel { width: 100%; margin-top: 0; padding-block: 2.75rem; overflow: hidden; mask-image: linear-gradient(to right, var(--transparent), var(--black) 4%, var(--black) 96%, var(--transparent)); -webkit-mask-image: linear-gradient(to right, var(--transparent), var(--black) 4%, var(--black) 96%, var(--transparent)); }
-  .track { display: flex; width: max-content; animation: marquee calc(var(--dancer-count) * 8s) linear infinite; will-change: transform; }
-  .dancer-list { display: flex; gap: 2.75rem; padding-right: 2.75rem; }
   .dancer-card { position: relative; width: clamp(10.5rem, 38vw, 13rem); flex: 0 0 auto; isolation: isolate; overflow: hidden; border-radius: .85rem; outline: 1px solid var(--header-color); outline-offset: -1px; color: var(--white); background: var(--primary-500); }
   .photo { position: relative; aspect-ratio: 3 / 4; overflow: hidden; background: var(--primary-500); }
   .photo img { width: 100%; height: 100%; object-fit: cover; -webkit-user-drag: none; }
@@ -96,14 +87,4 @@
   .actions { display: flex; margin-top: 2.5rem; align-items: center; flex-direction: column; gap: .85rem; }
   .cta { display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: .8rem 1.25rem; border-radius: 999px; color: var(--white); background: var(--primary-500); font-weight: 700; text-decoration: none; }
   .registration-link { color: var(--primary-200); font-size: .875rem; font-weight: 600; }
-
-  @keyframes marquee {
-    to { transform: translateX(-50%); }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .carousel { overflow-x: auto; }
-    .track { animation: none; }
-    .dancer-list[aria-hidden='true'] { display: none; }
-  }
 </style>
