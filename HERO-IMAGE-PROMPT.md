@@ -1,6 +1,10 @@
 # Dandy Dancers — a night at a Buenos Aires milonga
 
-Generate one entirely new photorealistic photograph from scratch for the homepage of Dandy Dancers. Use the attached main-hero.webp as a visual reference for framing, scale, depth, mood, color and the relationships between people. Imagine a photographer standing in the same spot on another night. Create fresh faces, fabrics, gestures and incidental details. Rebuild the scene from the ground up. Keep the reference’s visual hierarchy and correct any anatomical or optical mistakes you see.
+Attach the [approved hero photograph](static/images/main-hero-milonga-v3.webp) as the visual reference when using this prompt.
+
+## Generation prompt
+
+Generate one entirely new photorealistic photograph from scratch for the homepage of Dandy Dancers. Use the attached main-hero-milonga-v3.webp as a visual reference for framing, scale, depth, mood, color and the relationships between people. Imagine a photographer standing in the same spot on another night. Create fresh faces, fabrics, gestures and incidental details. Rebuild the scene from the ground up. Keep the reference’s visual hierarchy and correct any anatomical or optical mistakes you see.
 
 ## The moment
 
@@ -12,6 +16,7 @@ Use a horizontal 2:1 panorama, ideally 1774 × 887 pixels or a larger exact mult
 
 - In the lower right, place a woman in a sleeveless deep plum dress with dark loosely pinned hair and understated earrings. Center her face around 72% across and 64% down the frame. She smiles spontaneously at her partner, who is slightly closer to the camera, seen from behind in a dark shirt. His head and shoulder partially frame her. Keep their hands below the frame and the space in front of her clear. Both are gently out of focus. Her smile should be easy to read.
 - Make the first complete row of dancing couples the sharpest plane. Show several couples from head to shoe. Near the center, a man in a fitted black jacket, back toward the camera, and a woman in an elegant medium neutral gray dress pause chest to chest. Her arm rests high across his shoulders. His right arm wraps around her back. Each has collected their own feet, toes angled toward their partner. Keep both balanced and still.
+- Give the woman in gray a collected tango stance. Her legs are together, knees straight and relaxed, ankles touching and heels side by side directly beneath her hips. Let the skirt fall naturally to mid-calf. Show both matching black tango shoes with ankle straps and closed toes, angled toward her partner. A slight three-quarter view should keep each shoe distinct. Match their scale to the other dancers’ shoes and leave a sliver of parquet beneath them.
 - To their left, a silver-haired man in a dark patterned shirt dances with a woman in burgundy. To their right, a man in a pale shirt dances with a woman in a muted mauve skirt. Vary their posture and timing. Use compact, grounded Argentine social tango embraces, small pivots and quiet walking steps. Keep the floor busy behind the smiling woman, with narrow glimpses of parquet between couples.
 - Include adults of varied ages, builds and skin tones in contemporary evening clothes. Along both walls, guests watch the orchestra, talk or wait for a dance around small tables with glasses and candles. At lower left, a seated man and woman turn toward one another in conversation. Show the back of her head.
 - Center the raised stage slightly right of the frame’s midpoint, within the upper third. Keep the musicians visible above the dancers. Surround them with a gently gilded Art Deco arch, deep plum pleated velvet curtains, warm wall sconces, dark wood and aged plaster.
