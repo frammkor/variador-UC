@@ -46,7 +46,10 @@
     background: var(--primary-500);
   }
 
-  .preview-section.purple:has(+ :global(#dancers)) {
+  :global(.landing-intro) .preview-section.purple {
+    position: relative;
+    border-radius: 1.25rem 1.25rem 0 0;
+    box-shadow: 0 -0.75rem 2rem color-mix(in srgb, var(--primary-900) 32%, transparent);
     background: linear-gradient(
       to bottom,
       var(--primary-500) calc(100% - var(--section-space)),
@@ -147,6 +150,10 @@
   }
 
   @media (min-width: 55rem) {
+    :global(.landing-intro) .preview-section.purple {
+      border-radius: 2rem 2rem 0 0;
+    }
+
     .preview-layout {
       grid-template-columns: minmax(17rem, 0.75fr) minmax(0, 1.25fr);
       column-gap: 5rem;

@@ -1,8 +1,58 @@
 <script>
   let { copy, modalCopy, openModal, registrationHref, ctaHref } = $props();
+
+  /** @param {HTMLElement} hero */
+  function trackCover(hero) {
+    const motion = window.matchMedia('(prefers-reduced-motion: no-preference)');
+    let frame = 0;
+    let previous = -1;
+    let top = 0;
+    let visibleHeight = 1;
+
+    function update() {
+      frame = 0;
+      const intro = hero.parentElement;
+      if (!motion.matches || !intro) return;
+      const covered = top - intro.getBoundingClientRect().top;
+      const progress = Math.min(1, Math.max(0, covered / visibleHeight));
+      if (progress === previous) return;
+      previous = progress;
+      hero.style.setProperty('--cover', String(progress));
+    }
+
+    function schedule() {
+      if (motion.matches && !frame) frame = requestAnimationFrame(update);
+    }
+
+    function resize() {
+      // Let tall heroes scroll until their last action is visible before pinning.
+      const height = hero.offsetHeight;
+      visibleHeight = Math.min(height, window.innerHeight);
+      top = visibleHeight - height;
+      hero.style.setProperty('--pin-top', top + 'px');
+      schedule();
+    }
+
+    const observer = new ResizeObserver(resize);
+    observer.observe(hero);
+    window.addEventListener('resize', resize);
+    window.addEventListener('scroll', schedule, { passive: true });
+    motion.addEventListener('change', schedule);
+    resize();
+
+    return {
+      destroy() {
+        observer.disconnect();
+        window.removeEventListener('resize', resize);
+        window.removeEventListener('scroll', schedule);
+        motion.removeEventListener('change', schedule);
+        cancelAnimationFrame(frame);
+      }
+    };
+  }
 </script>
 
-<section class="hero">
+<section class="hero" use:trackCover>
   <div class="container hero-layout">
     <div class="hero-copy">
       <h1>{copy.title}<br />{copy.titleSecondLine}</h1>
@@ -39,6 +89,26 @@
     display: grid;
     gap: 3rem;
     align-items: center;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .hero:not(:has(:focus-visible)) {
+      position: sticky;
+      top: var(--pin-top, 0px);
+    }
+
+    .hero:not(:has(:focus-visible))::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: var(--primary-900);
+      opacity: calc(var(--cover, 0) * 0.55);
+    }
+
+    .hero:not(:has(:focus-visible)) .hero-copy {
+      opacity: clamp(0, calc(1.5 - var(--cover, 0) * 2), 1);
+    }
   }
 
   .hero-copy {

@@ -65,19 +65,21 @@
   languageLinks={{ en: '../en/', es: '../es/' }}
 />
 <main>
-  <HeroSection
-    copy={copy.hero}
-    ctaHref={whatsappHref}
-    {openModal}
-    modalCopy={copy.taxiDancer}
-    {registrationHref}
-  />
-  <AppPreviewSection
-    copy={copy.previewSection}
-    ctaHref={whatsappHref}
-    previewCopy={copy.hero.preview}
-    PreviewComponent={PhonePreview}
-  />
+  <div class="landing-intro">
+    <HeroSection
+      copy={copy.hero}
+      ctaHref={whatsappHref}
+      {openModal}
+      modalCopy={copy.taxiDancer}
+      {registrationHref}
+    />
+    <AppPreviewSection
+      copy={copy.previewSection}
+      ctaHref={whatsappHref}
+      previewCopy={copy.hero.preview}
+      PreviewComponent={PhonePreview}
+    />
+  </div>
   <DancersCarouselSection
     copy={copy.dancers}
     ctaHref={whatsappHref}
@@ -107,6 +109,11 @@
 </dialog>
 
 <style>
+  .landing-intro {
+    isolation: isolate;
+    background: var(--primary-900);
+  }
+
   dialog {
     width: min(calc(100% - 2rem), 38rem);
     max-height: calc(100vh - 2rem);
