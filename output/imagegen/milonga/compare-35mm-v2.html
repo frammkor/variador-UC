@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Milonga hero comparison</title>
+<style>
+body{margin:0;background:#150f18;color:white;font:1rem system-ui;min-height:100svh;display:grid;place-items:center}
+main{width:min(96vw,1774px)}
+header{display:flex;justify-content:space-between;padding:1em 0}
+figure{position:relative;margin:0;aspect-ratio:2;--split:50%}
+img{display:block;width:100%}
+#edit{position:absolute;inset:0;clip-path:inset(0 0 0 var(--split))}
+figure::after{content:"";position:absolute;left:var(--split);top:0;bottom:0;width:2px;background:white;pointer-events:none}
+input{width:100%;margin:1em 0;accent-color:#cf9be4;cursor:ew-resize}
+p{text-align:center;color:#dbcfdf;font-size:.9rem}
+</style>
+<main>
+<header><strong>First 35 mm edit</strong><strong>Softer light</strong></header>
+<figure><img src="documentary-35mm.webp" alt="First 35 mm edit"><img id="edit" src="documentary-35mm-v2.webp" alt="Edited milonga with softer shadows and natural textures"></figure>
+<input type="range" min="0" max="100" value="50" aria-label="Percentage of first edit photo shown" oninput="document.querySelector('figure').style.setProperty('--split',this.value+'%')">
+<p>Slide left for the full revision or right for the first edit.</p>
+</main>
+</html>
