@@ -122,7 +122,7 @@
     border: 1px solid var(--primary-200);
     border-radius: 1rem;
     color: var(--text-color);
-    background: var(--background-color);
+    background: var(--white);
     box-shadow: 0 1.5rem 4rem color-mix(in srgb, var(--primary-900) 28%, var(--transparent));
   }
 

@@ -1,0 +1,632 @@
+{
+  "/en/cookies-policy/": {
+    "lang": "en",
+    "title": "Cookies policy | Dandy Dancers",
+    "h1": [
+      "Cookies policy"
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "description": "Cookies policy — Dandy Dancers. Content coming soon.",
+      "robots": "noindex, follow",
+      "googlebot": "noindex, follow"
+    },
+    "canonical": [
+      "https://dandydancers.com/en/cookies-policy/"
+    ],
+    "alternates": {
+      "en": "https://dandydancers.com/en/cookies-policy/",
+      "es": "https://dandydancers.com/es/cookies-policy/",
+      "x-default": "https://dandydancers.com/en/cookies-policy/"
+    },
+    "jsonld": [],
+    "links": {
+      "https://dandydancers.com/en/": 2,
+      "https://www.instagram.com/dandydancers/": 2,
+      "https://wa.me/5491155284015?text=Hi%2C%20I%20am%20interested%20in%20the%20taxi%20dancer%20service.": 3,
+      "https://dandydancers.com/en/cookies-policy/": 2,
+      "https://dandydancers.com/es/cookies-policy/": 1,
+      "mailto:contact.dandydancers@gmail.com": 1,
+      "https://dandydancers.com/en/#why": 1,
+      "https://dandydancers.com/en/#dancers": 1,
+      "https://dandydancers.com/en/#testimonials": 1,
+      "https://dandydancers.com/en/#about": 1,
+      "https://dandydancers.com/en/taxi-dancer-registration/": 1,
+      "https://dandydancers.com/en/terms-of-service/": 1,
+      "https://dandydancers.com/en/privacy-policy/": 1
+    },
+    "anchors": []
+  },
+  "/en/": {
+    "lang": "en",
+    "title": "Tango Dance Partners in Buenos Aires | Dandy Dancers",
+    "h1": [
+      "Book Taxi Dancers"
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "description": "Book a professional tango dance partner for milongas, lessons, and practice in Buenos Aires. A welcoming local tango experience for adult travelers.",
+      "og:type": "website",
+      "og:site_name": "Dandy Dancers",
+      "og:title": "Tango Dance Partners in Buenos Aires | Dandy Dancers",
+      "og:description": "Book a professional tango dance partner for milongas, lessons, and practice in Buenos Aires. A welcoming local tango experience for adult travelers.",
+      "og:url": "https://dandydancers.com/en/",
+      "og:locale": "en_US",
+      "og:locale:alternate": "es_AR",
+      "og:image": "https://dandydancers.com/images/DD-social.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/png",
+      "og:image:alt": "Dandy Dancers",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Tango Dance Partners in Buenos Aires | Dandy Dancers",
+      "twitter:description": "Book a professional tango dance partner for milongas, lessons, and practice in Buenos Aires. A welcoming local tango experience for adult travelers.",
+      "twitter:image": "https://dandydancers.com/images/DD-social.png"
+    },
+    "canonical": [
+      "https://dandydancers.com/en/"
+    ],
+    "alternates": {
+      "en": "https://dandydancers.com/en/",
+      "es": "https://dandydancers.com/es/",
+      "x-default": "https://dandydancers.com/en/"
+    },
+    "jsonld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://dandydancers.com/#organization",
+            "name": "Dandy Dancers",
+            "url": "https://dandydancers.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://dandydancers.com/images/DD-logo.png"
+            },
+            "email": "mailto:contact.dandydancers@gmail.com",
+            "telephone": "+5491155284015",
+            "foundingDate": "2026",
+            "founder": {
+              "@type": "Person",
+              "@id": "https://dandydancers.com/#founder",
+              "name": "Franco Cespi",
+              "url": "https://francocespi.com/",
+              "image": "https://dandydancers.com/images/franco-cespi.webp",
+              "sameAs": [
+                "https://www.instagram.com/franco.cespi/"
+              ]
+            },
+            "sameAs": [
+              "https://www.instagram.com/dandydancers/",
+              "https://wa.me/5491155284015"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://dandydancers.com/#website",
+            "url": "https://dandydancers.com/",
+            "name": "Dandy Dancers",
+            "publisher": {
+              "@id": "https://dandydancers.com/#organization"
+            },
+            "inLanguage": [
+              "en",
+              "es"
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://dandydancers.com/en/#webpage",
+            "url": "https://dandydancers.com/en/",
+            "name": "Tango Dance Partners in Buenos Aires | Dandy Dancers",
+            "description": "Book a professional tango dance partner for milongas, lessons, and practice in Buenos Aires. A welcoming local tango experience for adult travelers.",
+            "isPartOf": {
+              "@id": "https://dandydancers.com/#website"
+            },
+            "about": {
+              "@id": "https://dandydancers.com/#service"
+            },
+            "inLanguage": "en"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://dandydancers.com/#service",
+            "name": "Professional tango dance partner booking in Buenos Aires",
+            "description": "Book a professional tango dance partner for milongas, lessons, and practice in Buenos Aires. A welcoming local tango experience for adult travelers.",
+            "provider": {
+              "@id": "https://dandydancers.com/#organization"
+            },
+            "areaServed": {
+              "@type": "City",
+              "name": "Buenos Aires",
+              "containedInPlace": {
+                "@type": "Country",
+                "name": "Argentina"
+              }
+            },
+            "audience": {
+              "@type": "Audience",
+              "audienceType": "Adult tango dancers and international travelers visiting Buenos Aires"
+            },
+            "availableLanguage": [
+              "Spanish",
+              "English",
+              "German",
+              "French",
+              "Turkish",
+              "Portuguese",
+              "Greek",
+              "Polish"
+            ],
+            "serviceType": "Professional tango dance partner for milongas, lessons, and practice"
+          }
+        ]
+      }
+    ],
+    "links": {
+      "https://dandydancers.com/en/": 3,
+      "https://www.instagram.com/dandydancers/": 2,
+      "https://wa.me/5491155284015?text=Hi%2C%20I%20am%20interested%20in%20the%20taxi%20dancer%20service.": 8,
+      "https://dandydancers.com/es/": 1,
+      "https://dandydancers.com/en/taxi-dancer-registration/": 3,
+      "https://francocespi.com/": 1,
+      "https://www.instagram.com/franco.cespi/": 1,
+      "mailto:contact.dandydancers@gmail.com": 1,
+      "https://dandydancers.com/en/#why": 1,
+      "https://dandydancers.com/en/#dancers": 1,
+      "https://dandydancers.com/en/#testimonials": 1,
+      "https://dandydancers.com/en/#about": 1,
+      "https://dandydancers.com/en/terms-of-service/": 1,
+      "https://dandydancers.com/en/privacy-policy/": 1,
+      "https://dandydancers.com/en/cookies-policy/": 1
+    },
+    "anchors": [
+      "dancers",
+      "why",
+      "testimonials",
+      "about"
+    ]
+  },
+  "/en/privacy-policy/": {
+    "lang": "en",
+    "title": "Privacy policy | Dandy Dancers",
+    "h1": [
+      "Privacy policy"
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "description": "Privacy policy — Dandy Dancers. Content coming soon.",
+      "robots": "noindex, follow",
+      "googlebot": "noindex, follow"
+    },
+    "canonical": [
+      "https://dandydancers.com/en/privacy-policy/"
+    ],
+    "alternates": {
+      "en": "https://dandydancers.com/en/privacy-policy/",
+      "es": "https://dandydancers.com/es/privacy-policy/",
+      "x-default": "https://dandydancers.com/en/privacy-policy/"
+    },
+    "jsonld": [],
+    "links": {
+      "https://dandydancers.com/en/": 2,
+      "https://www.instagram.com/dandydancers/": 2,
+      "https://wa.me/5491155284015?text=Hi%2C%20I%20am%20interested%20in%20the%20taxi%20dancer%20service.": 3,
+      "https://dandydancers.com/en/privacy-policy/": 2,
+      "https://dandydancers.com/es/privacy-policy/": 1,
+      "mailto:contact.dandydancers@gmail.com": 1,
+      "https://dandydancers.com/en/#why": 1,
+      "https://dandydancers.com/en/#dancers": 1,
+      "https://dandydancers.com/en/#testimonials": 1,
+      "https://dandydancers.com/en/#about": 1,
+      "https://dandydancers.com/en/taxi-dancer-registration/": 1,
+      "https://dandydancers.com/en/terms-of-service/": 1,
+      "https://dandydancers.com/en/cookies-policy/": 1
+    },
+    "anchors": []
+  },
+  "/en/taxi-dancer-registration/": {
+    "lang": "en",
+    "title": "Register as a Taxi Dancer — Dandy Dancers",
+    "h1": [
+      "Join Dandy Dancers"
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "description": "Apply to join the Dandy Dancers team of taxi dancers.",
+      "robots": "noindex, nofollow",
+      "googlebot": "noindex, nofollow"
+    },
+    "canonical": [],
+    "alternates": {},
+    "jsonld": [],
+    "links": {
+      "https://dandydancers.com/en/": 2,
+      "https://www.instagram.com/dandydancers/": 2,
+      "https://wa.me/5491155284015?text=Hi%2C%20I%20am%20interested%20in%20the%20taxi%20dancer%20service.": 3,
+      "https://dandydancers.com/en/taxi-dancer-registration/": 2,
+      "https://dandydancers.com/es/taxi-dancer-registration/": 1,
+      "https://forms.gle/xBP9ziEp49dAr5hq9": 3,
+      "mailto:contact.dandydancers@gmail.com": 1,
+      "https://dandydancers.com/en/#why": 1,
+      "https://dandydancers.com/en/#dancers": 1,
+      "https://dandydancers.com/en/#testimonials": 1,
+      "https://dandydancers.com/en/#about": 1,
+      "https://dandydancers.com/en/taxi-dancer-registration/#faq": 1,
+      "https://dandydancers.com/en/terms-of-service/": 1,
+      "https://dandydancers.com/en/privacy-policy/": 1,
+      "https://dandydancers.com/en/cookies-policy/": 1
+    },
+    "anchors": [
+      "why",
+      "faq"
+    ]
+  },
+  "/en/terms-of-service/": {
+    "lang": "en",
+    "title": "Terms of service | Dandy Dancers",
+    "h1": [
+      "Terms of service"
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "description": "Terms of service — Dandy Dancers. Content coming soon.",
+      "robots": "noindex, follow",
+      "googlebot": "noindex, follow"
+    },
+    "canonical": [
+      "https://dandydancers.com/en/terms-of-service/"
+    ],
+    "alternates": {
+      "en": "https://dandydancers.com/en/terms-of-service/",
+      "es": "https://dandydancers.com/es/terms-of-service/",
+      "x-default": "https://dandydancers.com/en/terms-of-service/"
+    },
+    "jsonld": [],
+    "links": {
+      "https://dandydancers.com/en/": 2,
+      "https://www.instagram.com/dandydancers/": 2,
+      "https://wa.me/5491155284015?text=Hi%2C%20I%20am%20interested%20in%20the%20taxi%20dancer%20service.": 3,
+      "https://dandydancers.com/en/terms-of-service/": 2,
+      "https://dandydancers.com/es/terms-of-service/": 1,
+      "mailto:contact.dandydancers@gmail.com": 1,
+      "https://dandydancers.com/en/#why": 1,
+      "https://dandydancers.com/en/#dancers": 1,
+      "https://dandydancers.com/en/#testimonials": 1,
+      "https://dandydancers.com/en/#about": 1,
+      "https://dandydancers.com/en/taxi-dancer-registration/": 1,
+      "https://dandydancers.com/en/privacy-policy/": 1,
+      "https://dandydancers.com/en/cookies-policy/": 1
+    },
+    "anchors": []
+  },
+  "/es/cookies-policy/": {
+    "lang": "es",
+    "title": "Política de cookies | Dandy Dancers",
+    "h1": [
+      "Política de cookies"
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "description": "Política de cookies — Dandy Dancers. Contenido disponible próximamente.",
+      "robots": "noindex, follow",
+      "googlebot": "noindex, follow"
+    },
+    "canonical": [
+      "https://dandydancers.com/es/cookies-policy/"
+    ],
+    "alternates": {
+      "en": "https://dandydancers.com/en/cookies-policy/",
+      "es": "https://dandydancers.com/es/cookies-policy/",
+      "x-default": "https://dandydancers.com/en/cookies-policy/"
+    },
+    "jsonld": [],
+    "links": {
+      "https://dandydancers.com/es/": 2,
+      "https://www.instagram.com/dandydancers/": 2,
+      "https://wa.me/5491155284015?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20taxi%20dancers.": 3,
+      "https://dandydancers.com/en/cookies-policy/": 1,
+      "https://dandydancers.com/es/cookies-policy/": 2,
+      "mailto:contact.dandydancers@gmail.com": 1,
+      "https://dandydancers.com/es/#why": 1,
+      "https://dandydancers.com/es/#dancers": 1,
+      "https://dandydancers.com/es/#testimonials": 1,
+      "https://dandydancers.com/es/#about": 1,
+      "https://dandydancers.com/es/taxi-dancer-registration/": 1,
+      "https://dandydancers.com/es/terms-of-service/": 1,
+      "https://dandydancers.com/es/privacy-policy/": 1
+    },
+    "anchors": []
+  },
+  "/es/": {
+    "lang": "es",
+    "title": "Bailarines de Tango en Buenos Aires | Dandy Dancers",
+    "h1": [
+      "Contratá Taxi Dancers"
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "description": "Reservá un bailarín profesional de tango para milongas, clases y prácticas en Buenos Aires. Una experiencia local para viajeros adultos.",
+      "og:type": "website",
+      "og:site_name": "Dandy Dancers",
+      "og:title": "Bailarines de Tango en Buenos Aires | Dandy Dancers",
+      "og:description": "Reservá un bailarín profesional de tango para milongas, clases y prácticas en Buenos Aires. Una experiencia local para viajeros adultos.",
+      "og:url": "https://dandydancers.com/es/",
+      "og:locale": "es_AR",
+      "og:locale:alternate": "en_US",
+      "og:image": "https://dandydancers.com/images/DD-social.png",
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:type": "image/png",
+      "og:image:alt": "Dandy Dancers",
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Bailarines de Tango en Buenos Aires | Dandy Dancers",
+      "twitter:description": "Reservá un bailarín profesional de tango para milongas, clases y prácticas en Buenos Aires. Una experiencia local para viajeros adultos.",
+      "twitter:image": "https://dandydancers.com/images/DD-social.png"
+    },
+    "canonical": [
+      "https://dandydancers.com/es/"
+    ],
+    "alternates": {
+      "en": "https://dandydancers.com/en/",
+      "es": "https://dandydancers.com/es/",
+      "x-default": "https://dandydancers.com/en/"
+    },
+    "jsonld": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://dandydancers.com/#organization",
+            "name": "Dandy Dancers",
+            "url": "https://dandydancers.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://dandydancers.com/images/DD-logo.png"
+            },
+            "email": "mailto:contact.dandydancers@gmail.com",
+            "telephone": "+5491155284015",
+            "foundingDate": "2026",
+            "founder": {
+              "@type": "Person",
+              "@id": "https://dandydancers.com/#founder",
+              "name": "Franco Cespi",
+              "url": "https://francocespi.com/",
+              "image": "https://dandydancers.com/images/franco-cespi.webp",
+              "sameAs": [
+                "https://www.instagram.com/franco.cespi/"
+              ]
+            },
+            "sameAs": [
+              "https://www.instagram.com/dandydancers/",
+              "https://wa.me/5491155284015"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://dandydancers.com/#website",
+            "url": "https://dandydancers.com/",
+            "name": "Dandy Dancers",
+            "publisher": {
+              "@id": "https://dandydancers.com/#organization"
+            },
+            "inLanguage": [
+              "en",
+              "es"
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://dandydancers.com/es/#webpage",
+            "url": "https://dandydancers.com/es/",
+            "name": "Bailarines de Tango en Buenos Aires | Dandy Dancers",
+            "description": "Reservá un bailarín profesional de tango para milongas, clases y prácticas en Buenos Aires. Una experiencia local para viajeros adultos.",
+            "isPartOf": {
+              "@id": "https://dandydancers.com/#website"
+            },
+            "about": {
+              "@id": "https://dandydancers.com/#service"
+            },
+            "inLanguage": "es"
+          },
+          {
+            "@type": "Service",
+            "@id": "https://dandydancers.com/#service",
+            "name": "Reserva de bailarines profesionales de tango en Buenos Aires",
+            "description": "Reservá un bailarín profesional de tango para milongas, clases y prácticas en Buenos Aires. Una experiencia local para viajeros adultos.",
+            "provider": {
+              "@id": "https://dandydancers.com/#organization"
+            },
+            "areaServed": {
+              "@type": "City",
+              "name": "Buenos Aires",
+              "containedInPlace": {
+                "@type": "Country",
+                "name": "Argentina"
+              }
+            },
+            "audience": {
+              "@type": "Audience",
+              "audienceType": "Personas adultas que bailan tango y viajeros internacionales que visitan Buenos Aires"
+            },
+            "availableLanguage": [
+              "Spanish",
+              "English",
+              "German",
+              "French",
+              "Turkish",
+              "Portuguese",
+              "Greek",
+              "Polish"
+            ],
+            "serviceType": "Bailarín profesional de tango para milongas, clases y prácticas"
+          }
+        ]
+      }
+    ],
+    "links": {
+      "https://dandydancers.com/es/": 3,
+      "https://www.instagram.com/dandydancers/": 2,
+      "https://wa.me/5491155284015?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20taxi%20dancers.": 8,
+      "https://dandydancers.com/en/": 1,
+      "https://dandydancers.com/es/taxi-dancer-registration/": 3,
+      "https://francocespi.com/": 1,
+      "https://www.instagram.com/franco.cespi/": 1,
+      "mailto:contact.dandydancers@gmail.com": 1,
+      "https://dandydancers.com/es/#why": 1,
+      "https://dandydancers.com/es/#dancers": 1,
+      "https://dandydancers.com/es/#testimonials": 1,
+      "https://dandydancers.com/es/#about": 1,
+      "https://dandydancers.com/es/terms-of-service/": 1,
+      "https://dandydancers.com/es/privacy-policy/": 1,
+      "https://dandydancers.com/es/cookies-policy/": 1
+    },
+    "anchors": [
+      "dancers",
+      "why",
+      "testimonials",
+      "about"
+    ]
+  },
+  "/es/privacy-policy/": {
+    "lang": "es",
+    "title": "Política de privacidad | Dandy Dancers",
+    "h1": [
+      "Política de privacidad"
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "description": "Política de privacidad — Dandy Dancers. Contenido disponible próximamente.",
+      "robots": "noindex, follow",
+      "googlebot": "noindex, follow"
+    },
+    "canonical": [
+      "https://dandydancers.com/es/privacy-policy/"
+    ],
+    "alternates": {
+      "en": "https://dandydancers.com/en/privacy-policy/",
+      "es": "https://dandydancers.com/es/privacy-policy/",
+      "x-default": "https://dandydancers.com/en/privacy-policy/"
+    },
+    "jsonld": [],
+    "links": {
+      "https://dandydancers.com/es/": 2,
+      "https://www.instagram.com/dandydancers/": 2,
+      "https://wa.me/5491155284015?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20taxi%20dancers.": 3,
+      "https://dandydancers.com/en/privacy-policy/": 1,
+      "https://dandydancers.com/es/privacy-policy/": 2,
+      "mailto:contact.dandydancers@gmail.com": 1,
+      "https://dandydancers.com/es/#why": 1,
+      "https://dandydancers.com/es/#dancers": 1,
+      "https://dandydancers.com/es/#testimonials": 1,
+      "https://dandydancers.com/es/#about": 1,
+      "https://dandydancers.com/es/taxi-dancer-registration/": 1,
+      "https://dandydancers.com/es/terms-of-service/": 1,
+      "https://dandydancers.com/es/cookies-policy/": 1
+    },
+    "anchors": []
+  },
+  "/es/taxi-dancer-registration/": {
+    "lang": "es",
+    "title": "Registrate como taxi dancer — Dandy Dancers",
+    "h1": [
+      "Sumate a Dandy Dancers"
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "description": "Postulate para formar parte del plantel de taxi dancers de Dandy Dancers.",
+      "robots": "noindex, nofollow",
+      "googlebot": "noindex, nofollow"
+    },
+    "canonical": [],
+    "alternates": {},
+    "jsonld": [],
+    "links": {
+      "https://dandydancers.com/es/": 2,
+      "https://www.instagram.com/dandydancers/": 2,
+      "https://wa.me/5491155284015?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20taxi%20dancers.": 3,
+      "https://dandydancers.com/en/taxi-dancer-registration/": 1,
+      "https://dandydancers.com/es/taxi-dancer-registration/": 2,
+      "https://forms.gle/xBP9ziEp49dAr5hq9": 3,
+      "mailto:contact.dandydancers@gmail.com": 1,
+      "https://dandydancers.com/es/#why": 1,
+      "https://dandydancers.com/es/#dancers": 1,
+      "https://dandydancers.com/es/#testimonials": 1,
+      "https://dandydancers.com/es/#about": 1,
+      "https://dandydancers.com/es/taxi-dancer-registration/#faq": 1,
+      "https://dandydancers.com/es/terms-of-service/": 1,
+      "https://dandydancers.com/es/privacy-policy/": 1,
+      "https://dandydancers.com/es/cookies-policy/": 1
+    },
+    "anchors": [
+      "why",
+      "faq"
+    ]
+  },
+  "/es/terms-of-service/": {
+    "lang": "es",
+    "title": "Términos del servicio | Dandy Dancers",
+    "h1": [
+      "Términos del servicio"
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "description": "Términos del servicio — Dandy Dancers. Contenido disponible próximamente.",
+      "robots": "noindex, follow",
+      "googlebot": "noindex, follow"
+    },
+    "canonical": [
+      "https://dandydancers.com/es/terms-of-service/"
+    ],
+    "alternates": {
+      "en": "https://dandydancers.com/en/terms-of-service/",
+      "es": "https://dandydancers.com/es/terms-of-service/",
+      "x-default": "https://dandydancers.com/en/terms-of-service/"
+    },
+    "jsonld": [],
+    "links": {
+      "https://dandydancers.com/es/": 2,
+      "https://www.instagram.com/dandydancers/": 2,
+      "https://wa.me/5491155284015?text=Hola%2C%20me%20interesa%20el%20servicio%20de%20taxi%20dancers.": 3,
+      "https://dandydancers.com/en/terms-of-service/": 1,
+      "https://dandydancers.com/es/terms-of-service/": 2,
+      "mailto:contact.dandydancers@gmail.com": 1,
+      "https://dandydancers.com/es/#why": 1,
+      "https://dandydancers.com/es/#dancers": 1,
+      "https://dandydancers.com/es/#testimonials": 1,
+      "https://dandydancers.com/es/#about": 1,
+      "https://dandydancers.com/es/taxi-dancer-registration/": 1,
+      "https://dandydancers.com/es/privacy-policy/": 1,
+      "https://dandydancers.com/es/cookies-policy/": 1
+    },
+    "anchors": []
+  },
+  "/": {
+    "lang": "en",
+    "title": "Dandy Dancers",
+    "h1": [
+      "Dandy Dancers"
+    ],
+    "meta": {
+      "viewport": "width=device-width, initial-scale=1",
+      "robots": "noindex, follow",
+      "refresh": "0; url=./en/"
+    },
+    "canonical": [
+      "https://dandydancers.com/en/"
+    ],
+    "alternates": {
+      "en": "https://dandydancers.com/en/",
+      "es": "https://dandydancers.com/es/",
+      "x-default": "https://dandydancers.com/en/"
+    },
+    "jsonld": [],
+    "links": {
+      "https://dandydancers.com/en/": 1,
+      "https://wa.me/5491155284015?text=Hi%2C%20I%20am%20interested%20in%20the%20taxi%20dancer%20service.": 1
+    },
+    "anchors": []
+  }
+}

@@ -65,6 +65,7 @@
   .section-links { display: flex; align-items: flex-start; flex-direction: column; gap: .8rem; }
   h2 { margin: 0 0 .45rem; color: var(--primary-200); font-size: .75rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
   .section-links a, .social-link { font-size: .875rem; font-weight: 600; }
+  .social-column h2 { color: var(--social-accent); }
   .social-link { display: inline-flex; align-items: center; gap: .65rem; }
   .social-icon { display: grid; width: 2.5rem; height: 2.5rem; place-items: center; border: 1px solid color-mix(in srgb, var(--white) 24%, var(--transparent)); border-radius: 50%; }
   .social-icon .fill { fill: currentColor; stroke: none; }

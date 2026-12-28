@@ -61,22 +61,10 @@
   }
 
   .portrait-frame {
-    position: relative;
     width: min(100%, 15rem);
     aspect-ratio: 1;
-    border: 3px solid var(--primary-500);
     border-radius: 50%;
     overflow: hidden;
-  }
-
-  .portrait-frame::after {
-    position: absolute;
-    inset: 0;
-    content: '';
-    background: var(--primary-500);
-    mix-blend-mode: color;
-    opacity: .18;
-    pointer-events: none;
   }
 
   .portrait {
@@ -84,7 +72,6 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    filter: sepia(.1) saturate(.96) hue-rotate(225deg);
   }
 
   .about-layout :global(.section-title) {
@@ -135,7 +122,7 @@
     border: 1px solid var(--primary-200);
     border-radius: 1rem;
     color: var(--text-color);
-    background: var(--background-color);
+    background: var(--white);
     box-shadow: 0 1.5rem 4rem color-mix(in srgb, var(--primary-900) 28%, var(--transparent));
   }
 

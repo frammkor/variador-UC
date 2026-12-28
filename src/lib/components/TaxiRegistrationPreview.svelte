@@ -98,7 +98,7 @@
               <span class="profile-avatar"><img src={search.image} alt={copy.profile.name} width="320" height="320" loading="lazy" draggable="false" /></span>
             </span>
             <span class="profile-name"><strong>{copy.profile.name}</strong><small>{search.peopleCount} {search.peopleCount === 1 ? copy.person : copy.people}</small></span>
-            <span class="profile-rating">★ {search.rating}</span>
+            <span class="profile-rating"><span aria-hidden="true">★</span> {search.rating}</span>
           </div>
 
           <div class="profile-summary">
@@ -167,7 +167,8 @@
   .profile-name { display: flex; min-width: 0; flex-direction: column; }
   .profile-name strong { overflow: hidden; font-size: .75rem; white-space: nowrap; text-overflow: ellipsis; }
   .profile-name small { color: var(--gray-500); font-size: .52rem; }
-  .profile-rating { color: var(--success-600); font-size: .62rem; font-weight: 800; }
+  .profile-rating span { color: var(--success-500); }
+  .profile-rating { color: var(--gray-600); font-size: .62rem; font-weight: 800; }
   .profile-summary { display: flex; padding-top: .55rem; flex-direction: column; gap: .15rem; border-top: 1px solid var(--primary-200); font-size: .55rem; line-height: 1.35; }
   .profile-summary > span { color: var(--gray-600); }
   .profile-summary p { margin: .25rem 0 0; color: var(--gray-500); }

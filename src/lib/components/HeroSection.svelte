@@ -82,7 +82,7 @@
         color-mix(in srgb, var(--primary-900) 56%, var(--transparent)) 52%,
         color-mix(in srgb, var(--primary-900) 32%, var(--transparent)) 100%
       ),
-      url('/images/main-hero-milonga-v3.webp') center / cover no-repeat;
+      url('/images/main-hero-milonga-v5.webp') center / cover no-repeat;
   }
 
   .hero-layout {
@@ -199,7 +199,7 @@
           color-mix(in srgb, var(--primary-900) 18%, transparent) 65%,
           color-mix(in srgb, var(--primary-900) 76%, transparent) 100%
         ),
-        url('/images/main-hero-milonga-v3.webp') 82.13% center / cover no-repeat;
+        url('/images/main-hero-milonga-v5-mobile.webp') center 70% / cover no-repeat;
     }
 
     /* Leave the foreground faces visible between the copy and the actions. */

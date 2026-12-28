@@ -1,0 +1,335 @@
+{
+  "navigation": {
+    "languageSelector": "Selector de idioma",
+    "tagline": [
+      "Pasá menos tiempo en la silla",
+      "y más tiempo bailando."
+    ],
+    "socialLinks": "Redes sociales y enlaces de contacto",
+    "whatsappMessage": "Hola, me interesa el servicio de taxi dancers."
+  },
+  "metaTitle": "Bailarines de Tango en Buenos Aires | Dandy Dancers",
+  "metaDescription": "Reservá un bailarín profesional de tango para milongas, clases y prácticas en Buenos Aires. Una experiencia local para viajeros adultos.",
+  "hero": {
+    "title": "Contratá",
+    "titleSecondLine": "Taxi Dancers",
+    "supporting": "Te ayudamos a encontrar un bailarín para vivir la experiencia de tango que soñás en Buenos Aires.",
+    "cta": "Contratar un taxi dancer",
+    "registrationCta": "Quiero ser un Dandy",
+    "preview": {
+      "label": "Vista ilustrativa de la plataforma",
+      "tapHint": "Deslizá para explorar",
+      "progressLabel": "Pasos de la demostración",
+      "previousStep": "Paso anterior",
+      "nextStep": "Paso siguiente",
+      "steps": [
+        "Elegí tu milonga",
+        "Elegí un bailarín disponible",
+        "Reserva confirmada"
+      ],
+      "eventType": "Milonga",
+      "viewProfile": "Ver perfil",
+      "age": "Edad",
+      "reviews": "Reseñas",
+      "candidatesPending": "Todavía pueden sumarse más candidatos…",
+      "continue": "Continuar",
+      "successLead": "Tu noche de tango ya está lista.",
+      "successNote": "Te enviaremos todos los detalles.",
+      "withDancer": "con Tito"
+    }
+  },
+  "taxiDancer": {
+    "title": "¿Qué es un taxi dancer?",
+    "modalClose": "Cerrar",
+    "description": "Un taxi dancer es un bailarín profesional que podés contratar para compartir una milonga, una clase o una práctica. Además de bailar, puede ayudarte a sentirte cómodo en la escena local, comprender sus códigos y aprovechar al máximo tu tiempo en la pista."
+  },
+  "previewSection": {
+    "eyebrow": "Contratar un Taxi Dancer nunca fue tan fácil",
+    "title": "Agendá con tu Dandy en 3 simples pasos",
+    "cta": "Contratar un taxi dancer",
+    "steps": [
+      {
+        "title": "Elegí la milonga.",
+        "description": "Buscá la milonga que más te guste por fecha, horario y lugar."
+      },
+      {
+        "title": "Elegí a tu bailarín ideal",
+        "description": "Explorá los bailarines disponibles y elegí al Dandy que quieras."
+      },
+      {
+        "title": "Listo.",
+        "description": "Estás en buenas manos. Vos disfrutá de la milonga."
+      }
+    ]
+  },
+  "why": {
+    "linkLabel": "Por qué Dandy Dancers",
+    "eyebrow": "Tu tiempo es valioso",
+    "title": "No te quedes sin bailar",
+    "intro": "Transformá la experiencia de baile que estás buscando",
+    "cta": "Contratar un taxi dancer",
+    "items": [
+      {
+        "title": "Sentite parte de la escena de baile",
+        "description": "Un Dandy te orienta en los códigos y rituales de las milongas desde la primera tanda."
+      },
+      {
+        "title": "Bailá al nivel que buscás",
+        "description": "Elegí un bailarín acorde a tu estilo para disfrutar cada tanda."
+      },
+      {
+        "title": "Aprovechá mejor las clases",
+        "description": "Un bailarín bilingüe puede ayudarte a entender mejor las clases dictadas en el idioma local."
+      },
+      {
+        "title": "Conectate con la comunidad local",
+        "description": "Conocé el ambiente y conectate con la comunidad sin la incomodidad de llegar solo."
+      },
+      {
+        "title": "Practicá en un entorno real",
+        "description": "Probá nuevas técnicas, hacé preguntas y ganá confianza sin sentirte juzgado."
+      },
+      {
+        "title": "Disfrutá con comodidad y tranquilidad",
+        "description": "Disfrutá de compañía confiable y orientación personalizada mientras aprovechás tu tiempo en Buenos Aires."
+      }
+    ]
+  },
+  "dancers": {
+    "eyebrow": "Nuestros Dandies",
+    "title": "Conocé a los bailarines",
+    "intro": "En cada abrazo, una historia. Elegí con quién compartir la tuya.",
+    "carouselLabel": "Perfiles de Dandy Dancers",
+    "primaryCta": "Contratar un taxi dancer",
+    "registrationCta": "Quiero ser un Dandy"
+  },
+  "about": {
+    "eyebrow": "Detrás del proyecto",
+    "title": "Sobre el fundador",
+    "description": "Franco Cespi es un programador nacido en Buenos Aires, Argentina, con una trayectoria de más de 15 años en el mundo del tango. Viniendo de familia tanguera, empezó a bailar desde muy chico y logró unir los dos mundos que más le apasionan: el baile milonguero y el software.",
+    "moreLink": "Más sobre Franco",
+    "modalTitle": "Conocé a Franco Cespi",
+    "modalDescription": "Franco Cespi es el fundador de Dandy Dancers. Creó el proyecto a partir de una idea simple: ayudar a que más personas vivan el tango en Buenos Aires con confianza y en buena compañía.",
+    "websiteLink": "francocespi.com",
+    "instagramLink": "@franco.cespi",
+    "modalClose": "Cerrar información sobre el fundador"
+  },
+  "registration": {
+    "eyebrow": "Sé parte de nuestro equipo de taxi dancers",
+    "title": "Sumate a Dandy Dancers",
+    "metaTitle": "Registrate como taxi dancer — Dandy Dancers",
+    "metaDescription": "Postulate para formar parte del plantel de taxi dancers de Dandy Dancers.",
+    "paragraphs": [
+      "Completá el formulario para que podamos conocerte un poco más.",
+      "Si tu perfil encaja con lo que estamos buscando, nos vamos a poner en contacto con vos para contarte los próximos pasos."
+    ],
+    "cta": "¡Quiero sumarme!",
+    "why": {
+      "eyebrow": "Por qué sumarte",
+      "title": "Más oportunidades, menos vueltas",
+      "intro": "Encontrá propuestas claras en un solo lugar y elegí las que encajen con tu agenda.",
+      "cta": "¡Quiero sumarme!",
+      "items": [
+        {
+          "title": "Conseguí más trabajos",
+          "description": "Conectá con personas de la comunidad que ya están buscando un taxi dancer. Trabajamos para acercarte oportunidades con frecuencia, para que elijas las que mejor encajen con vos."
+        },
+        {
+          "title": "Tu tarifa es 100% tuya",
+          "description": "Definí cuánto vale tu trabajo sin intermediarios que recorten tu caché. Dandy Dancers no descuenta nada de tu tarifa: la persona paga por separado el cargo del servicio al confirmar la reserva."
+        },
+        {
+          "title": "Todo en un solo lugar",
+          "description": "Encontrá en un solo lugar las oportunidades que hoy circulan entre chats, grupos y redes. Revisá cada búsqueda y anotate sin perseguir conversaciones."
+        },
+        {
+          "title": "Elegí con libertad",
+          "description": "Decidí cuándo, dónde y con quién querés bailar. Antes de anotarte, revisá el perfil de la persona y las condiciones de la noche para elegir con tranquilidad a quién querés abrazar."
+        },
+        {
+          "title": "Hacé valer tu trayectoria",
+          "description": "Mostrá tu experiencia, tu estilo y tu recorrido profesional. Construí una reputación dentro de Dandy Dancers para que nuevas personas puedan conocerte y elegirte."
+        },
+        {
+          "title": "Sin idas y vueltas",
+          "description": "Una vez que fuiste elegido, recibís el día, la hora, el lugar, la duración y las condiciones acordadas. Si algo cambia, te avisamos para que no tengas que perseguir información."
+        }
+      ]
+    },
+    "previewSection": {
+      "steps": [
+        {
+          "title": "Te están buscando",
+          "description": "Explorá búsquedas de taxi dancers ordenadas por día y hora y elegí la que mejor encaje con tu agenda."
+        },
+        {
+          "title": "Elegí tu trabajo",
+          "description": "Anotate para bailar con quien más te entusiasme."
+        },
+        {
+          "title": "Ya hiciste tu cabeceo",
+          "description": "Te avisaremos si fuiste elegido."
+        }
+      ]
+    },
+    "preview": {
+      "label": "Vista ilustrativa de la plataforma",
+      "progressLabel": "Pasos de la demostración de disponibilidad",
+      "tapHint": "Deslizá para explorar",
+      "steps": [
+        "Se busca Dandy",
+        "Detalle de la búsqueda",
+        "Ya hiciste tu cabeceo"
+      ],
+      "days": [
+        "Jueves 24 de octubre",
+        "Viernes 25 de octubre",
+        "Sábado 26 de octubre"
+      ],
+      "availableSearches": "Búsquedas disponibles de taxi dancers",
+      "person": "persona",
+      "people": "personas",
+      "milonga": "Milonga",
+      "date": "Fecha",
+      "meetingTime": "Encuentro",
+      "duration": "Duración",
+      "paymentTotal": "Recibís al finalizar",
+      "perHour": "por hora",
+      "dancingSince": "Baila desde",
+      "favoriteOrchestra": "Orquesta favorita",
+      "profile": {
+        "name": "Sophie",
+        "level": "Principiante",
+        "since": "2024",
+        "nationality": "Francesa",
+        "role": "Seguidora",
+        "orchestra": "Osvaldo Pugliese",
+        "bio": "Descubriendo el tango de Buenos Aires con curiosidad y alegría."
+      },
+      "apply": "Estoy disponible",
+      "successLead": "Le avisamos que estás disponible.",
+      "successNote": "Te avisaremos si fuiste elegido."
+    },
+    "comparison": {
+      "eyebrow": "Otra forma de trabajar",
+      "title": "Tu abrazo vale",
+      "intro": "La herramienta perfecta para trabajar por tu cuenta.",
+      "carouselLabel": "Temas de comparación",
+      "swipeHint": "Deslizá para ver más",
+      "columns": {
+        "solo": "Por tu cuenta",
+        "intermediary": "Con otros",
+        "dandy": "Con Dandy Dancers"
+      },
+      "items": [
+        {
+          "title": "Tu tarifa",
+          "solo": "La negociás.",
+          "intermediary": "La definen por vos.",
+          "dandy": "La definís vos."
+        },
+        {
+          "title": "Tu tiempo",
+          "solo": "Coordinar todo lleva tiempo.",
+          "intermediary": "Delegás, pero perdés el control.",
+          "dandy": "Ves qué hay y te anotás en segundos."
+        },
+        {
+          "title": "Cerrar el trabajo",
+          "solo": "Mensajes y seguimiento manual.",
+          "intermediary": "Idas y vueltas con un tercero.",
+          "dandy": "Te avisamos cuándo y dónde."
+        },
+        {
+          "title": "Con quién bailás",
+          "solo": "Dependés de tu red.",
+          "intermediary": "Dependés de otros.",
+          "dandy": "Vos elegís."
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "Preguntas frecuentes",
+      "title": "Lo que necesitás saber",
+      "items": [
+        {
+          "question": "¿Cómo funciona Dandy Dancers para los bailarines?",
+          "answer": "Explorás búsquedas ordenadas por día y hora, revisás los detalles y te anotás en las que te interesan. La persona elige entre los bailarines disponibles y te avisamos si fuiste elegido."
+        },
+        {
+          "question": "¿Anotarme significa que el trabajo ya está confirmado?",
+          "answer": "No. Anotarte le avisa a la persona que estás disponible. El trabajo se confirma sólo si te elige y, en ese momento, te enviamos los detalles finales."
+        },
+        {
+          "question": "¿Tengo que cargar mi disponibilidad por adelantado?",
+          "answer": "No. Ves las búsquedas ordenadas por día y hora y elegís las que encajan con tu agenda."
+        },
+        {
+          "question": "¿Qué información veo antes de anotarme?",
+          "answer": "Podés revisar la milonga, la fecha, la hora de encuentro, la duración, la cantidad de personas, la información del perfil, su puntuación y las condiciones del servicio antes de decidir."
+        },
+        {
+          "question": "¿Quién define mi tarifa por hora?",
+          "answer": "Vos. Tu tarifa se muestra junto con la duración y las condiciones de la búsqueda, para que todo quede claro antes de comprometerte."
+        },
+        {
+          "question": "¿Puedo anotarme en más de una búsqueda?",
+          "answer": "Sí, podés anotarte a todos los trabajos que quieras. Si alguno se superpone y una persona te elige, te damos de baja automáticamente de las otras búsquedas para que no tengas que preocuparte por nada."
+        },
+        {
+          "question": "¿Qué pasa si la milonga cambia de lugar o se cancela?",
+          "answer": "Te avisamos del cambio. Si cambia la dirección, recibís la información actualizada. Si se cancela, te ayudamos a gestionar la reprogramación o cancelación según las condiciones del servicio."
+        }
+      ]
+    }
+  },
+  "testimonials": {
+    "eyebrow": "Testimonios",
+    "titleStart": "Más que un baile:",
+    "titleHighlight": "un momento compartido.",
+    "placeholderLabel": "Cliente de Dandy Dancers",
+    "carouselLabel": "Carrusel de testimonios",
+    "items": [
+      {
+        "name": "Claire M.",
+        "quote": "Solo tenía unas pocas noches en Buenos Aires y no quería pasarlas esperando una invitación. Mi bailarín me hizo sentir a gusto desde que llegamos, me explicó cómo funcionaba la milonga y me ayudó a disfrutar cada tanda."
+      },
+      {
+        "name": "Sophie L.",
+        "quote": "Ir a una milonga sin compañía en una ciudad nueva me resultaba intimidante. Tener a alguien confiable a mi lado eliminó esa incertidumbre. Pude relajarme, bailar y sentirme parte de la comunidad tanguera local en lugar de sentir que no pertenecía."
+      },
+      {
+        "name": "Emma R.",
+        "quote": "Todavía estoy mejorando mi tango y me preocupaba no tener suficiente experiencia para las milongas de Buenos Aires. Mi bailarín se adaptó a mi nivel, me dio confianza e hizo que cada baile fuera disfrutable en lugar de estresante."
+      },
+      {
+        "name": "Anna K.",
+        "quote": "Compartir una clase con una pareja profesional hizo una enorme diferencia. Me ayudó a entender las indicaciones del profesor, practicar correctamente los movimientos y después probar lo aprendido en una milonga real."
+      },
+      {
+        "name": "Laura D.",
+        "quote": "Buscaba algo más que alguien con quien bailar: quería entender la cultura del tango en Buenos Aires. Mi bailarín me mostró las costumbres locales, respondió mis preguntas y me ayudó a vivir la milonga de una manera mucho más auténtica."
+      }
+    ]
+  },
+  "footer": {
+    "navigationTitle": "Explorá",
+    "navigationLabel": "Secciones de la página principal",
+    "socialTitle": "Seguinos",
+    "legalLabel": "Información legal",
+    "whatsappMessage": "Hola, me interesa el servicio de taxi dancers."
+  },
+  "legal": {
+    "eyebrow": "Legal",
+    "comingSoon": "Contenido disponible próximamente.",
+    "terms": {
+      "title": "Términos del servicio"
+    },
+    "privacy": {
+      "title": "Política de privacidad"
+    },
+    "cookies": {
+      "title": "Política de cookies"
+    }
+  }
+}
